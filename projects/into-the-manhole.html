@@ -1,0 +1,826 @@
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.17.2 by Michael Rose
+  Copyright 2013-2019 Michael Rose - mademistakes.com | @mmistakes
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+<html lang="en" class="no-js">
+  <head><meta name="robots" content="noindex, nofollow">
+
+    <meta charset="utf-8">
+
+<!-- begin _includes/seo.html --><title>Into the Manhole - IMXD Lab</title>
+<meta name="description" content="6DoF VR Narrative - IMXD Lab, IDC School of Design, IIT Bombay">
+
+
+  <meta name="author" content="IMXD Lab">
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="IMXD Lab">
+<meta property="og:title" content="Into the Manhole">
+<meta property="og:url" content="https://adityasirsat60.github.io/imxd-staging/projects/into-the-manhole">
+
+
+  <meta property="og:description" content="6DoF VR Narrative - IMXD Lab, IDC School of Design, IIT Bombay">
+
+
+
+  <meta property="og:image" content="https://adityasirsat60.github.io/imxd-staging/assets/img/projects/manholeproject/manhole2_header.gif">
+
+
+
+  <meta property="og:image" content="https://adityasirsat60.github.io/imxd-staging/assets/img/projects/manholeproject/manhole2_teaser_small.jpg">
+
+
+
+
+
+  <meta property="article:published_time" content="2025-09-30T00:00:00+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://adityasirsat60.github.io/imxd-staging/projects/into-the-manhole">
+
+
+
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    
+      "@type": "ResearchOrganization",
+      "name": "IMXD Lab",
+      "alternateName": "Immersive Media Experience Design Lab",
+      "url": "https://adityasirsat60.github.io/imxd-staging/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "IDC School of Design, IIT Bombay",
+        "url": "https://www.idc.iitb.ac.in/",
+        "parentOrganization": {
+          "@type": "CollegeOrUniversity",
+          "name": "Indian Institute of Technology Bombay",
+          "url": "https://www.iitb.ac.in/"
+        }
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Mumbai",
+        "addressRegion": "Maharashtra",
+        "addressCountry": "IN"
+      },
+      "logo": "https://adityasirsat60.github.io/imxd-staging/assets/img/imxd-share.jpg",
+      "sameAs": ["https://www.linkedin.com/company/imxd-lab/","https://www.youtube.com/channel/UCxd5Sh7w0gD1sHfzug4ChDA","https://github.com/vratidc"]
+    
+  }
+</script>
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "Into the Manhole",
+    "url": "https://adityasirsat60.github.io/imxd-staging/projects/into-the-manhole",
+    "image": "https://adityasirsat60.github.io/imxd-staging/assets/img/projects/manholeproject/manhole2_teaser_small.jpg",
+    "description": "6DoF VR Narrative - IMXD Lab, IDC School of Design, IIT Bombay",
+    "dateCreated": "2025",
+    "keywords": "VR, VR Film, Narrative, Research",
+    "creator": [{ "@type": "Person", "name": "Jayesh Pillai" },{ "@type": "Person", "name": "Abhishek Verma" },{ "@type": "Person", "name": "Shiva Teja Banda" },{ "@type": "Person", "name": "Ananda Bathena" }],
+    "producer": {
+      "@type": "ResearchOrganization",
+      "name": "IMXD Lab, IDC School of Design, IIT Bombay",
+      "url": "https://adityasirsat60.github.io/imxd-staging/"
+    }
+  }
+</script>
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+<link href="/imxd-staging/feed.xml" type="application/atom+xml" rel="alternate" title="IMXD Lab Feed">
+
+<!-- FONTS -->
+
+<link href="https://fonts.googleapis.com/css?family=Open+Sans&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Mukta&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Fira+Sans&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Fira+Code&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans|IBM+Plex+Serif&display=swap" rel="stylesheet">
+
+<!-- https://t.co/dKP3o1e -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/imxd-staging/assets/css/main.css">
+
+<meta name="theme-color" content="#008055">
+<link rel="icon" sizes="192x192" href="/imxd-staging/assets/img/favicons/IMXD_Favicon_1.png">
+
+<!--[if IE]>
+  <style>
+    /* old IE unsupported flexbox fixes */
+    .greedy-nav .site-title {
+      padding-right: 3em;
+    }
+    .greedy-nav button {
+      position: absolute;
+      top: 0;
+      right: 0;
+      height: 100%;
+    }
+  </style>
+<![endif]-->
+
+
+  
+    
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+  
+    
+    <script src="https://unpkg.com/isotope-layout@3.0.6/dist/isotope.pkgd.min.js"></script>
+  
+    
+    <script src="https://aframe.io/releases/1.0.4/aframe.min.js"></script>
+  
+
+
+    <!-- start custom head snippets -->
+
+
+
+<!-- insert favicons. use https://realfavicongenerator.net/ -->
+
+<!-- end custom head snippets -->
+
+
+  </head>
+
+  <body class="layout--manholeprojectspage">
+    <nav class="skip-links">
+  <h2 class="screen-reader-text">Skip links</h2>
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    <!--[if lt IE 9]>
+<div class="notice--danger align-center" style="margin: 0;">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience.</div>
+<![endif]-->
+
+    
+
+<div class="masthead">
+    <div class="masthead__inner-wrap">
+        <div class="masthead__menu">
+            <nav id="site-nav" class="new-nav">
+
+                
+
+
+                
+                <a class="site-logo" href="/imxd-staging/"><img src="https://vratidc.github.io/assets/img/imxd-logo-nb.png" alt="IMXD Lab"></a>
+                
+
+
+                
+
+
+                <ul class="visible-links">
+                    
+                    <li class="dropdown ">
+                        <a class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Works <i class="fa fa-caret-down fa-sm" aria-hidden="true"></i><span class="caret"></span></a>
+                        <ul class="dropdown-content">
+                            
+                            <li>
+                                <a href="/imxd-staging/projects"> Projects</a>
+                            </li>
+                            
+                            <li>
+                                <a href="/imxd-staging/publications"> Publications</a>
+                            </li>
+                            
+                            <li>
+                                <a href="/imxd-staging/activities"> Activities</a>
+                            </li>
+                            
+                        </ul>
+                    </li>
+                    
+                    
+                    
+                    <li class="masthead__menu-item">
+                        <a href="/imxd-staging/updates/">Updates</a>
+                    </li>
+                    
+                    
+                    
+                    <li class="masthead__menu-item">
+                        <a href="/imxd-staging/people">People</a>
+                    </li>
+                    
+                    
+                    
+                    <li class="masthead__menu-item">
+                        <a href="/imxd-staging/about">About</a>
+                    </li>
+                    
+                    
+                    
+                    <li class="masthead__menu-item">
+                        <a href="/imxd-staging/contact">Contact</a>
+                    </li>
+                    
+                    
+                </ul>
+
+                <ul class="hidden-links hidden" id="dropdown-links">
+                    
+                    <li class="dropdown active">
+                        <ul class="dropdown-content">
+                            
+                            <li>
+                                <a href="/imxd-staging/projects"> Projects</a>
+                            </li>
+                            
+                            <li>
+                                <a href="/imxd-staging/publications"> Publications</a>
+                            </li>
+                            
+                            <li>
+                                <a href="/imxd-staging/activities"> Activities</a>
+                            </li>
+                            
+                        </ul>
+                    </li>
+                    
+                    
+                    
+                    <li class="masthead__menu-item">
+                        <a href="/imxd-staging/updates/">Updates</a>
+                    </li>
+                    
+                    
+                    
+                    <li class="masthead__menu-item">
+                        <a href="/imxd-staging/people">People</a>
+                    </li>
+                    
+                    
+                    
+                    <li class="masthead__menu-item">
+                        <a href="/imxd-staging/about">About</a>
+                    </li>
+                    
+                    
+                    
+                    <li class="masthead__menu-item">
+                        <a href="/imxd-staging/contact">Contact</a>
+                    </li>
+                    
+                    
+                </ul>
+
+
+                <button class="new-nav__toggle" id="dropdown-button" type="button">
+                    <span class="visually-hidden">Toggle menu</span>
+                    <div class="navicon" id="dropdown-button-logo" type="button-logo"></div>
+                </button>
+            </nav>
+        </div>
+    </div>
+</div>
+
+
+<script>
+    var dropdown = document.getElementById("dropdown-links");
+    var button = document.getElementById("dropdown-button");
+    var buttonlogo = document.getElementById("dropdown-button-logo");
+    button.onclick = function() {
+
+        if (dropdown.className === "hidden-links hidden") {
+            dropdown.className = "hidden-links visible";
+        } else {
+            dropdown.className = "hidden-links hidden";
+        }
+
+        console.log("Dropped");
+    }
+
+    buttonlogo.onclick = function() {
+
+        if (dropdown.className === "hidden-links hidden") {} else {}
+
+    }
+
+
+
+    window.onclick = function(event) {
+
+        if (event.target != dropdown && event.target != button && event.target != buttonlogo) {
+            console.log("Window Click");
+
+            if (dropdown.className === "hidden-links visible") {
+                dropdown.className = "hidden-links hidden";
+            }
+        }
+    }
+
+</script>
+
+
+    <div class="initial-content">
+      
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="page__hero"
+  style=" "
+>
+  
+    <img src="/imxd-staging/assets/img/projects/manholeproject/manhole2_header.gif" alt="Into the Manhole" class="page__hero-image">
+  
+  
+
+    
+</div>
+
+
+
+
+
+
+<div id="main" role="main" class="" style="margin-top: 0;">
+
+    <article class="page" itemscope itemtype="https://schema.org/CreativeWork">
+        
+        <meta itemprop="headline" content="Into the Manhole">
+        
+        <meta itemprop="description" content="6DoF VR Narrative">
+        
+        <meta itemprop="datePublished" content="2025-09-30T00:00:00+00:00">
+
+        <div class="page__inner-wrap">
+            
+            <header>
+                <h1 id="page-title" class="page__title" itemprop="headline">Into the Manhole
+</h1>
+            </header>
+            
+
+            <section class="page__content" itemprop="text">
+                
+
+                
+                <div class=>
+                    <p class="project_team_members">Jayesh Pillai | Abhishek Verma | Shiva Teja Banda | Ananda Bathena</p>
+                </div>
+                
+
+                
+            
+
+                <p><strong>Synopsis: </strong> <i>“Compelled by the exigencies of poor economic life and caste identity, Amitabh, a young law graduate, becomes a manual scavenger. One day, to earn some extra money to support his family, he decides to get inside a large, unsafe sewer to clear a blockage. He has neither protective gear nor an accompanying engineer to check for poisonous gases. Will Amitabh come out safely?”</i>
+<br /><br /></p>
+
+<p>This is a 6 degrees-of-freedom (6DoF) VR narrative experience created using the Unreal game engine. This experience is part of a <a href="https://adityasirsat60.github.io/imxd-staging/manhole-project" target="_blank" style="color:#cc9200;">larger project</a>  that aims to spread awareness about the dangers of manual scavenging in India. The production of the film was supported by IRCC, IIT Bombay.</p>
+
+<p><br /></p>
+
+<figure class="align-center" style="width:100%;">
+  <img loading="lazy" src="https://adityasirsat60.github.io/imxd-staging/assets/img/projects/manholeproject/ITM_img/ITM_Laurels.png" alt="ITM_Laurels" />
+</figure>
+
+<p><br /></p>
+
+<!-- Courtesy of embedresponsively.com //-->
+<div class="responsive-video-container">
+
+  <iframe src="https://www.youtube-nocookie.com/embed/-4-xjF6OTHM" frameborder="0" allowfullscreen=""></iframe>
+
+</div>
+
+<figcaption>Into the Manhole - Trailer</figcaption>
+
+<p><br /></p>
+<hr style="height:1px;border-width:0;color:#fcd5ce;background-color:#fcd5ce" />
+
+<h2 id="awards--recognition">Awards &amp; Recognition</h2>
+
+<h3 id="awards">Awards:</h3>
+<ul>
+  <li><i class="fa-solid fa-trophy" style="margin-right: 0.5em; color:#cc9200;"></i> Received the <a href="https://www.instagram.com/ficci_frames/p/DH5xzpVSNFE/?img_index=2" target="_blank" style="color:#cc9200;">FICCI BAF Award 2025 for Best XR Short Film</a>, India</li>
+  <li><i class="fa-solid fa-trophy" style="margin-right: 0.5em; color:#cc9200;"></i> Received the Jury Award <a href="https://sites.google.com/courant3d.org/site/accueil/archives/festival-c3d-2025/2025-palmar%C3%A8s" target="_blank" style="color:#cc9200;">Grand Prix Réalité Virtuelle at Courant3D 2025</a>, France</li>
+  <li><i class="fa-solid fa-trophy" style="margin-right: 0.5em; color:#cc9200;"></i> Received the <a href="https://laval-virtual.com/en/the-2026-laval-virtual-awards-selection/" target="_blank" style="color:#cc9200;">Laval Virtual Award 2026 for the category “XR for a Cause”</a>, France</li>
+</ul>
+
+<h3 id="official-selections">Official Selections:</h3>
+<ul>
+  <li>Official Selection at Courant3D 2025, France</li>
+  <li>Official Invitation at First Films Fest 2026, India</li>
+  <li>Official Selection at Laval Virtual Experiences 2026, France</li>
+  <li>Official Invitation at <a href="https://www.bisff.org/bbs/board.php?bo_table=2026_pro093eng&amp;wr_id=3" target="_blank" style="color:#cc9200;">Busan International Short Film Festival 2026</a>, South Korea</li>
+</ul>
+
+<p>‘Into the Manhole’ Wins Multiple Accolades: <a href="https://imxd.in/updates/ITM-accolades/" target="_blank" style="color:#cc9200;">See updates here.</a></p>
+
+<p><br /></p>
+<hr style="height:1px;border-width:0;color:#fcd5ce;background-color:#fcd5ce" />
+
+<h2 id="vr-narrative">VR Narrative</h2>
+
+<p>In the evolving landscape of film and storytelling, Virtual Reality (VR) is emerging as a transformative medium. Unlike traditional films constrained by a static frame, VR offers six degrees of freedom, allowing audiences to explore stories from multiple perspectives and move within the story environment. This shift from passive observation to active participation poses both opportunities and challenges for narrative creators. Among the projects exploring this new frontier is “Into the Manhole” a work that attempts to merge the boundaries of film and interactive experience.</p>
+
+<p>A detailed documentation of our design process and technical pipeline will be updated soon.
+<br /><br /></p>
+
+<!-- 360-degree image embed. -->
+<div class="vr_single">
+    <a-scene loading-screen="dotsColor: white; backgroundColor: #008055;" class="" embedded="" style="margin:0px; padding:0px;" vr-mode-ui="enterVRButton: #myEnterVRButton; enterARButton: #myEnterARButton">
+          <a id="myEnterVRButton" href="#">
+            <div id="VRButton">
+              <i class="fas fa-expand"></i>
+              <i class="fas fa-vr-cardboard"></i>
+            </div>
+          </a>
+          <a id="myEnterARButton" href="#"></a>
+  <!-- 360-degree image. -->
+  <a-entity rotation="0 0 0" animation="property: rotation; to: 0 360 0; loop: true; dur: 500000; easing: linear">
+        <a-sky class="ARcarousel" id="image-360" radius="100" rotation="0 -90 0" src="/imxd-staging/assets/img/projects/manholeproject/ITM_img/ITM_360.jpg"></a-sky>
+    </a-entity>
+</a-scene>
+    <div class="vr_overlay">  
+    <img loading="lazy" src="/imxd-staging/assets/img/360/360_icon.png" alt="" />
+    </div>
+</div>
+<figcaption>A 360° view from the VR Narrative</figcaption>
+
+<p><br /></p>
+<hr style="height:1px;border-width:0;color:#fcd5ce;background-color:#fcd5ce" />
+
+<h2 id="media-coverage">Media Coverage</h2>
+
+<ul>
+  <li>IIT Bombay (2026)
+    <ul>
+      <li><a href="https://www.linkedin.com/posts/indian-institute-of-technology-bombay_the-vr-narrativeinto-the-manholecreated-activity-7387358982920646656-n6fU" target="_blank" style="color:#cc9200;">‘Into The Manhole’ wins the Jury Award "Grand Prix Réalité Virtuelle" at Courant3D 2025, France ▸</a><br /></li>
+    </ul>
+  </li>
+  <li>FICCI Frames (2025)
+    <ul>
+      <li><a href="https://www.instagram.com/ficci_frames/p/DH5xzpVSNFE/?img_index=1" target="_blank" style="color:#cc9200;">Winners, Runner-Ups, and Nominees of the XR Category at the BAF Awards 2025 ▸</a><br /></li>
+    </ul>
+  </li>
+  <li>IDC School of Design (2025)
+    <ul>
+      <li><a href="https://www.idc.iitb.ac.in/events/news-and-awards/%E2%80%98-manhole%E2%80%99-wins-ficci-baf-award-2025" target="_blank" style="color:#cc9200;">‘Into The Manhole’ wins FICCI BAF Award 2025 for Best XR Short Film ▸</a><br /></li>
+    </ul>
+  </li>
+  <li>IIT Bombay - Alumni Association (2025)
+    <ul>
+      <li><a href="https://acr.iitbombay.org/news/iit-bombays-vr-film-wins-top-honour-at-ficci-baf-awards/" target="_blank" style="color:#cc9200;">IIT Bombay’s VR film wins top honour at FICCI BAF Awards ▸</a><br /></li>
+    </ul>
+  </li>
+  <li>IIT Bombay (2025)
+    <ul>
+      <li><a href="https://www.linkedin.com/posts/indian-institute-of-technology-bombay_into-the-manhole-the-6dof-vr-narrative-created-activity-7313799853183066112-Rgiu/" target="_blank" style="color:#cc9200;">‘Into The Manhole’ wins the FICCI Best Animated Frames Award 2025 ▸</a><br /></li>
+    </ul>
+  </li>
+</ul>
+
+<p><br /></p>
+
+<figure class="align-center" style="width:100%;">
+  <img loading="lazy" src="https://adityasirsat60.github.io/imxd-staging/assets/img/projects/manholeproject/ITM_img/ITM_screenshot2.jpg" alt="ITM_screenshot2" />
+  <figcaption>A screenshot from the experience: Amitabh clearing the sludge.</figcaption>
+</figure>
+
+<p><br /></p>
+<hr style="height:1px;border-width:0;color:#fcd5ce;background-color:#fcd5ce" />
+
+<h2 id="collaborators">Collaborators</h2>
+
+<figure class="third ">
+  
+    
+      <a href="https://imxd.in/" title="IMXD Lab">
+        <img loading="lazy" src="/imxd-staging/assets/img/projects/manholeproject/manhole_img/partners_logo_imxdlab.png" alt="IMXD Lab" />
+      </a>
+    
+  
+    
+      <a href="https://www.idc.iitb.ac.in/" title="IDC School of Design, IIT Bombay">
+        <img loading="lazy" src="/imxd-staging/assets/img/projects/manholeproject/manhole_img/partners_logo_idc.png" alt="IDC School of Design, IIT Bombay" />
+      </a>
+    
+  
+    
+      <a href="https://www.deckor.co/" title="Deckor.co">
+        <img loading="lazy" src="/imxd-staging/assets/img/projects/manholeproject/manhole_img/partners_logo_deckor.png" alt="Deckor.co" />
+      </a>
+    
+  
+  
+</figure>
+
+<figcaption style="text-align: left; margin-top: 0px;">The production of the VR Narrative was supported by IRCC, IIT Bombay.</figcaption>
+
+<hr style="height:1px;border-width:0;color:#fcd5ce;background-color:#fcd5ce" />
+
+<h2 id="core-team">Core Team</h2>
+
+<div class="people" style="display:grid">
+
+  <div class="entries-grid">
+
+  <div class="people_grid__item_4">
+  <article class="people__item" itemscope="" itemtype="https://schema.org/CreativeWork">  
+  <div class="people__item-teaser" style="background-image: url(/imxd-staging/assets/img/projects/manholeproject/manhole_img_people/ITM_abhishek.png); background-size: cover;background-position: center;">
+  </div>
+  <h2 class="people__item-title" itemprop="headline" style="text-align: center;"><a href="https://www.idc.iitb.ac.in/people/abhishek-verma/" target="_blank" rel="noopener">Abhishek Verma</a></h2>
+  <p style="margin-bottom: 0px; text-align: center;" class="people__item-excerpt" itemprop="description">Writer &amp; Director</p>
+  </article>
+  </div>
+
+  <div class="people_grid__item_4">
+  <article class="people__item" itemscope="" itemtype="https://schema.org/CreativeWork">  
+  <div class="people__item-teaser" style="background-image: url(/imxd-staging/assets/img/projects/manholeproject/manhole_img_people/ITM_jayesh.png); background-size: cover;background-position: center;">
+  </div>
+  <h2 class="people__item-title" itemprop="headline" style="text-align: center;"><a href="https://www.idc.iitb.ac.in/people/jayesh-pillai/" target="_blank" rel="noopener">Jayesh Pillai</a></h2>
+  <p style="margin-bottom: 0px; text-align: center;" class="people__item-excerpt" itemprop="description">VR Director</p>
+  </article>
+  </div>
+
+  <div class="people_grid__item_4">
+  <article class="people__item" itemscope="" itemtype="https://schema.org/CreativeWork">  
+  <div class="people__item-teaser" style="background-image: url(/imxd-staging/assets/img/projects/manholeproject/manhole_img_people/ITM_shiva.png); background-size: cover;background-position: center;">
+  </div>
+  <h2 class="people__item-title" itemprop="headline" style="text-align: center;"><a href="https://homepages.iitb.ac.in/~30005958/" target="_blank" rel="noopener">Shiva Teja Banda</a></h2>
+  <p style="margin-bottom: 0px; text-align: center;" class="people__item-excerpt" itemprop="description">Technical Director</p>
+  </article>
+  </div>
+
+  <div class="people_grid__item_4">
+  <article class="people__item" itemscope="" itemtype="https://schema.org/CreativeWork">  
+  <div class="people__item-teaser" style="background-image: url(/imxd-staging/assets/img/projects/manholeproject/manhole_img_people/ITM_ananda.png); background-size: cover;background-position: center;">
+  </div>
+  <h2 class="people__item-title" itemprop="headline" style="text-align: center;"><a href="https://anandabathena.com/" target="_blank" rel="noopener">Ananda Bathena</a></h2>
+  <p style="margin-bottom: 0px; text-align: center;" class="people__item-excerpt" itemprop="description">Sound Design &amp; Background Score</p>
+  </article>
+  </div>
+
+
+  </div>
+
+</div>
+
+<hr style="height:1px;border-width:0;color:#fcd5ce;background-color:#fcd5ce" />
+
+<div class="manhole-team-links" style="min-width: 50%; margin-top: 0px; padding-bottom: 0px; padding-right: 0px;padding-left: 0; display: inline-block; vertical-align : top;">
+  <h3 id="page-title" class="page__title" style="margin-top: 20px;">Production Team</h3>
+  <p><small>
+    <a href="https://www.linkedin.com/in/artarivu/" target="_blank"><b>Arivukkarasu Periyasamy</b></a> : MoCap Cleanup &amp; Character Animation<br />
+    <a href="https://www.linkedin.com/in/harshal-yadav-125a8a195/" target="_blank"><b>Harshal Yadav</b></a> : MoCap Cleanup &amp; Character Animation<br />
+    <a href="https://www.linkedin.com/in/uttham-prakash-a-926024286/" target="_blank"><b>Uttham Prakash</b></a> : Unreal Technical Artist<br />
+    <a href="https://www.linkedin.com/in/zecharia-s-490853261/" target="_blank"><b>Zechariah Sari</b></a> : Unreal Technical Artist<br />
+    <a href="https://www.linkedin.com/in/muskan-ahuja-918aab222/" target="_blank"><b>Muskan Ahuja</b></a> : Additional 3D Modeling &amp; Texturing<br />
+    <a href="https://www.linkedin.com/in/bishal-brahma-543678312/" target="_blank"><b>Bishal Brahma</b></a> : Additional 3D Modeling &amp; Texturing<br />
+    <a href="https://www.linkedin.com/in/pranjal-saini-609911225/" target="_blank"><b>Pranjal Saini</b></a> : Posters &amp; Branding<br />
+    <a href="https://www.instagram.com/ammu_srees/" target="_blank" style="color:#cc9200;"><b>Nandhini Sreekumar</b></a> : Posters &amp; Branding<br />
+  </small></p>
+</div>
+
+<div class="manhole-team-links" style="min-width: 45%; margin-top: 0px; padding-bottom: 0px; padding-right: 0px;padding-left: 0; display: inline-block; vertical-align : top;">
+  <h3 id="page-title" class="page__title" style="margin-top: 20px;">Cast (Voice &amp; Mocap)</h3>
+  <p><small>
+    <a href="https://www.linkedin.com/in/aniruddha-deodhar-040534223?" target="_blank"><b>Aniruddha Deodhar</b></a> : Bunty Ram<br />
+    <a href="https://www.linkedin.com/in/adarsh-kumar-85a91a272/" target="_blank"><b>Gandharva Walavalkar</b></a> : Amitabh Ruth<br />
+    <a href="https://www.linkedin.com/in/adarsh-kumar-85a91a272/" target="_blank"><b>Adarsh Kumar</b></a> : Amitabh Ruth<br />
+    <a href="http://linkedin.com/in/gvsree" target="_blank"><b>G V Sreekumar</b></a> : Angry Uncle<br />
+  </small></p>
+</div>
+
+<hr style="height:1px;border-width:0;color:#fcd5ce;background-color:#fcd5ce" />
+
+<div class="manhole-team-links" style="margin-top: 0px; padding-bottom: 0px; padding-right: 0px;padding-left: 0; display: inline-block; vertical-align : top;">
+  <h3 id="page-title" class="page__title" style="margin-top: 20px;">Special Thanks</h3>
+  <p><small>
+    <a href="/imxd-staging/projects/manhole-short-film" target="_blank"><b>Manhole Short Film Team</b></a><br />
+  </small></p>
+</div>
+<hr style="height:1px;border-width:0;color:#fcd5ce;background-color:#fcd5ce" />
+
+
+
+             </section>
+        </div>
+
+    </article>   
+
+</div>
+
+    </div>
+
+    
+
+    <div id="footer" class="page__footer-manhole">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+<div class="page__footer-links"><a href="/imxd-staging/projects">Projects</a><span class="footer-sep" aria-hidden="true">•</span><a href="/imxd-staging/publications">Publications</a><span class="footer-sep" aria-hidden="true">•</span><a href="/imxd-staging/activities">Activities</a><span class="footer-sep" aria-hidden="true">•</span><a href="/imxd-staging/updates/">Updates</a><span class="footer-break footer-break--mobile" aria-hidden="true"></span><span class="footer-sep" aria-hidden="true">•</span><a href="/imxd-staging/openings">Openings</a><span class="footer-break footer-break--desktop" aria-hidden="true"></span><span class="footer-sep footer-sep--mobile" aria-hidden="true">•</span><a href="/imxd-staging/contact">Contact</a><span class="footer-sep" aria-hidden="true">•</span><a href="/imxd-staging/sites">Internal Sites</a><span class="footer-break footer-break--mobile" aria-hidden="true"></span><span class="footer-sep" aria-hidden="true">•</span><a href="http://www.idc.iitb.ac.in/" target="_blank">IDC School of Design</a><span class="footer-sep" aria-hidden="true">•</span><a href="http://www.iitb.ac.in/" target="_blank">IIT Bombay</a></div>
+
+<br>
+
+<div class="page__footer-follow">
+<a href="https://www.linkedin.com/company/imxd-lab/" target="_blank" itemprop="sameAs" rel="nofollow noopener noreferrer" title="LinkedIn">
+	<i class="fab fa-linkedin-in fa-fw" aria-hidden="true"></i>
+</a>
+<span class="footer-sep" aria-hidden="true">•</span><a href="https://www.youtube.com/channel/UCxd5Sh7w0gD1sHfzug4ChDA" target="_blank" itemprop="sameAs" rel="nofollow noopener noreferrer" title="YouTube">
+	<i class="fab fa-youtube fa-fw" aria-hidden="true"></i>
+</a>
+<span class="footer-sep" aria-hidden="true">•</span><a href="https://github.com/vratidc" target="_blank" itemprop="sameAs" rel="nofollow noopener noreferrer" title="GitHub">
+	<i class="fab fa-github fa-fw" aria-hidden="true"></i>
+</a>
+</div>
+
+<br>
+
+<div class="page__footer-copyright">&copy; IMXD 2026
+
+</div>
+
+<div class="page__footer-credits">
+    Powered by <a href="https://jekyllrb.com" target="_blank" rel="nofollow">Jekyll</a>, <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" target="_blank" rel="nofollow">Minimal Mistakes</a> &amp; <a href="https://aframe.io/" target="_blank" rel="nofollow">A-Frame</a>.
+</div>
+
+
+      </footer>
+    </div>
+
+    
+  <script src="/imxd-staging/assets/js/main.min.js"></script>
+  <script src="https://kit.fontawesome.com/569218584e.js" crossorigin="anonymous"></script>
+
+
+
+
+
+
+
+  <script>
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'G-4VL1KV3F9J']);
+  
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+</script>
+
+
+
+
+
+
+
+
+<script>
+  // Showcase cards are positioned by script, so jump to a linked project once the page has settled.
+  window.addEventListener("load", function () {
+    var target = location.hash.indexOf("#project-") === 0 && document.getElementById(location.hash.slice(1));
+    if (target) { setTimeout(function () { target.scrollIntoView(); }, 300); }
+  });
+</script>
+
+      <style>
+.videoWrapper {
+	position: relative;
+	padding-bottom: 56.333%;
+	height: 0;
+    background: black;
+}
+.videoWrapper iframe {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+    border: 0;
+}    
+</style>
+
+<script>
+function get_youtube_id(url) {
+    var p = /^(?:https?:\/\/)?(?:www\.)?(?:youtu\.be\/|youtube\.com\/(?:embed\/|v\/|watch\?v=|watch\?.+&v=))((\w|-){11})(?:\S+)?$/;
+    return (url.match(p)) ? RegExp.$1 : false;
+}
+function vimeo_embed(url,el) {
+    var id = false;
+    $.ajax({
+      url: 'https://vimeo.com/api/oembed.json?url='+url,
+      async: true,
+      success: function(response) {
+        if(response.video_id) {
+          id = response.video_id;
+          if(url.indexOf('autoplay=1') !== -1) var autoplay=1; else var autoplay=0;
+          if(url.indexOf('loop=1') !== -1) var loop=1; else var loop=0;
+          var theInnerHTML = '<div class="videoWrapper"><iframe src="https://player.vimeo.com/video/'+id+'/?byline=0&title=0&portrait=0';
+          if(autoplay==1) theInnerHTML += '&autoplay=1';
+          if(loop==1) theInnerHTML += '&loop=1';
+          theInnerHTML += '" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe></div>'; 
+          el.innerHTML = theInnerHTML;
+        }
+      }
+    });
+}
+function video_embed() {
+    var p = document.getElementsByTagName('p');
+    for(var i = 0; i < p.length; i++) {
+        //check if this is an external url (that starts with https:// or http://
+        if (p[i].innerHTML.indexOf("http://") == 0 ||
+            p[i].innerHTML.indexOf("https://") == 0) {
+            var youtube_id = get_youtube_id(p[i].innerHTML);
+            if(youtube_id) {
+                if(p[i].innerHTML.indexOf('autoplay=1') !== -1) var autoplay=1; else var autoplay=0;
+                if(p[i].innerHTML.indexOf('loop=1') !== -1) var loop=1; else var loop=0;
+                var theInnerHTML = '<div class="videoWrapper"><iframe width="720" height="420" src="https://www.youtube.com/embed/' + youtube_id + '?rel=0&showinfo=0';
+                if(autoplay==1) theInnerHTML += '&autoplay=1';
+                if(loop==1) theInnerHTML += '&loop=1&playlist='+youtube_id+'&version=3';
+                if(p[i].innerHTML.indexOf('start=') !== -1) theInnerHTML += '&start='+p[i].innerHTML.substring(p[i].innerHTML.indexOf('start=')+6);
+                theInnerHTML += '" frameborder="0" allowfullscreen></iframe></div>';
+                p[i].innerHTML = theInnerHTML;
+            }
+            if(p[i].innerHTML.indexOf('vimeo.com') !== -1) {
+                //ask vimeo for the id and place the embed
+                vimeo_embed(p[i].innerHTML,p[i]);
+            }
+        }
+    }
+}
+video_embed();
+
+function mp3_embed() {
+    var p = document.getElementsByTagName('p');
+    for(var i = 0; i < p.length; i++) {
+        if(p[i].innerHTML.indexOf('.mp3') !== -1) {
+            var str = p[i].innerHTML.split('?');
+            if(str.length == 1) str[1] = '';
+            var str1 = str[1];
+            str1 = str1.replace('&','').replace('&','');
+            str1 = str1.replace('autoplay=1','').replace('autoplay=0','');
+            str1 = str1.replace('loop=1','').replace('loop=0','');
+            str1 = str1.replace('controls=0','').replace('controls=1','');
+
+            if (str[0].lastIndexOf('.mp3', str[0].length - 4) === str[0].length - 4 && str1.length == 0) {
+                if(str[1].indexOf('autoplay=1') !== -1) var autoplay=1; else var autoplay=0;
+                if(str[1].indexOf('loop=1') !== -1) var loop=1; else var loop=0;
+                if(str[1].indexOf('controls=0') !== -1) var controls=0; else var controls=1;
+                var newInnerHTML = '<audio';
+                if(autoplay==1) newInnerHTML += ' autoplay';
+                if(loop==1) newInnerHTML += ' loop';
+                if(controls==1) newInnerHTML += ' controls';
+                newInnerHTML += '><source src="'+str[0]+'" type="audio/mpeg">Your browser does not support the audio element.</audio>';
+                p[i].innerHTML = newInnerHTML;
+            }
+        }
+    }
+}
+mp3_embed();
+</script>
+
+  </body>
+</html>

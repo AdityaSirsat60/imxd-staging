@@ -1,0 +1,722 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://adityasirsat60.github.io/imxd-staging/feed.xml" rel="self" type="application/atom+xml" /><link href="https://adityasirsat60.github.io/imxd-staging/" rel="alternate" type="text/html" /><updated>2026-12-22T09:34:31+00:00</updated><id>https://adityasirsat60.github.io/imxd-staging/feed.xml</id><title type="html">IMXD Lab</title><subtitle>Immersive Media Experience Design Lab, IDC, IIT Bombay</subtitle><author><name>IMXD Lab</name><email>imxdlab@gmail.com</email></author><entry><title type="html">Student Projects Showcase at IndiaHCI 2026</title><link href="https://adityasirsat60.github.io/imxd-staging/indiahci-2026-showcase" rel="alternate" type="text/html" title="Student Projects Showcase at IndiaHCI 2026" /><published>2026-10-29T00:00:00+00:00</published><updated>2026-10-29T00:00:00+00:00</updated><id>https://adityasirsat60.github.io/imxd-staging/indiahci-2026-student-showcase</id><content type="html" xml:base="https://adityasirsat60.github.io/imxd-staging/indiahci-2026-showcase"><![CDATA[<p>Student projects from the IMXD Lab courses, showcased at IndiaHCI 2026.<br /><br /></p>]]></content><author><name>IMXD Lab</name><email>imxdlab@gmail.com</email></author><category term="updates" /><category term="xr" /><category term="showcase" /><summary type="html"><![CDATA[Seven projects across the Arts Track and Posters & Demos]]></summary></entry><entry><title type="html">Introduction to Extended Reality: Creating Augmented Reality Experiences - Project Showcase</title><link href="https://adityasirsat60.github.io/imxd-staging/pid-ar-showcase-2026" rel="alternate" type="text/html" title="Introduction to Extended Reality: Creating Augmented Reality Experiences - Project Showcase" /><published>2026-10-07T00:00:00+00:00</published><updated>2026-10-07T00:00:00+00:00</updated><id>https://adityasirsat60.github.io/imxd-staging/pid-ar-showcase-2026</id><content type="html" xml:base="https://adityasirsat60.github.io/imxd-staging/pid-ar-showcase-2026"><![CDATA[<p>Here presented are the outcomes from the workshop Introduction to Extended Reality: Creating Augmented Reality Experiences at Parul Institute of Design, Parul University Vadodara.<br />
+    • Duration: 3 days<br />
+    • Project Development: 2 days<br /><br />
+</p>]]></content><author><name>IMXD Lab</name><email>imxdlab@gmail.com</email></author><category term="showcase" /><category term="ar" /><category term="showcase" /><summary type="html"><![CDATA[Student AR projects from the 3-day workshop at Parul Institute of Design, Vadodara]]></summary></entry><entry><title type="html">Design for VR - Autumn 2026</title><link href="https://adityasirsat60.github.io/imxd-staging/de677-course-2026" rel="alternate" type="text/html" title="Design for VR - Autumn 2026" /><published>2026-07-17T00:00:00+00:00</published><updated>2026-07-17T00:00:00+00:00</updated><id>https://adityasirsat60.github.io/imxd-staging/de677-course-2026</id><content type="html" xml:base="https://adityasirsat60.github.io/imxd-staging/de677-course-2026"><![CDATA[<p><br />
+Welcome to the course homepage of DE677 - Design for Virtual Reality.
+<br />
+(17 Aug - 28 Aug 2026)
+<br /><br /></p>
+
+<h2 id="schedule">Schedule</h2>
+<p>Below is the course schedule for the two weeks and the corresponding venues.</p>
+
+<figure class="align-center" style="width:100%;">
+  <img src="https://adityasirsat60.github.io/imxd-staging\assets\img\course\de677-schedule-autumn2026.png" alt="DE677 Course Schedule - Autumn 2026" />
+</figure>
+
+<h2 id="updates">Updates</h2>
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 10px;"> <small>  28 Aug 2026  </small> </span></p>
+
+<p>The outcomes from this Autumn 2026 course are updated here: <a href="https://imxd.in/de677-showcase-2026" target="_blank">Project Showcase - Design for VR 2026</a>.</p>
+
+<hr style="height:1px;border-width:0;background-color:lightgrey" />
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 10px;"> <small>  7 Aug 2026  </small> </span><br style="line-height: 10px" /></p>
+
+<p>The development sessions for VR and AR will be taken by <a href="https://www.linkedin.com/in/elvira-mishra-596b311a1/" target="_blank">Elvira Mishra</a>,
+<a href="https://in.linkedin.com/in/bstg" target="_blank">Shiva Teja Banda</a> and
+<a href="https://www.linkedin.com/in/aditya-sirsat-7b4653258/" target="_blank">Aditya Sirsat</a>.</p>
+
+<p>A folder containing Development Tutorials will be shared here, where you will find instructions on how to set up your systems for XR development. Note that this folder link will be accessible only within the IITB network or through the IITB VPN.</p>
+
+<hr style="height:1px;border-width:0;background-color:lightgrey;" />
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 10px;"> <small>  6 Aug 2026  </small> </span></p>
+
+<p>Student projects from the previous courses:</p>
+<ul>
+  <li><a href="https://imxd.in/de712-showcase-2026" target="_blank">Project Showcase - Design for XR - Spring 2026</a></li>
+  <li><a href="https://imxd.in/de677-showcase-2025" target="_blank">Project Showcase - Design for VR (Elective) - Autumn 2025</a></li>
+  <li><a href="https://imxd.in/de712-showcase-2025" target="_blank">Project Showcase - Design for XR - Spring 2025</a></li>
+  <li><a href="https://imxd.in/de677-showcase-2024" target="_blank">Project Showcase - Design for VR (Elective) - Autumn 2024</a></li>
+  <li><a href="https://imxd.in/de712-showcase-2024" target="_blank">Project Showcase - Design for XR - Spring 2024</a></li>
+  <li><a href="https://imxd.in/de677-showcase-2023" target="_blank">Project Showcase - Design for VR (Elective) - Autumn 2023</a></li>
+  <li><a href="https://imxd.in/de677-showcase-2022" target="_blank">Project Showcase - Design for VR (Elective) - Autumn 2022</a></li>
+  <li><a href="https://imxd.in/de677-showcase-2021" target="_blank">Project Showcase - Design for VR (Elective) - Autumn 2021</a></li>
+</ul>
+
+<hr style="height:1px;border-width:0;background-color:lightgrey" />
+
+<p><br /></p>
+
+<h2 id="lectures---outline">Lectures - Outline</h2>
+<ol>
+  <li>History
+    <ul>
+      <li>Evolution of Communication Media</li>
+      <li>Evolution of VR</li>
+    </ul>
+  </li>
+  <li>Present
+    <ul>
+      <li>VR &amp; Technology</li>
+      <li>How &amp; Why VR Works</li>
+      <li>Understanding XR</li>
+      <li>Design Process: <br />
+a. Interactive Experiences <br />
+b. 360 / Spatial Narratives</li>
+    </ul>
+  </li>
+  <li>Future
+    <ul>
+      <li>Applications of XR</li>
+      <li>Potential of XR</li>
+    </ul>
+  </li>
+</ol>
+
+<p><br /></p>
+<hr />]]></content><author><name>IMXD Lab</name><email>imxdlab@gmail.com</email></author><category term="course" /><category term="workshop" /><category term="xr" /><summary type="html"><![CDATA[Course - Autumn 2026 (17 - 28 Aug 2026) - IMXD Lab, IDC School of Design, IIT Bombay]]></summary></entry><entry><title type="html">‘Into the Manhole’ Wins Multiple Accolades</title><link href="https://adityasirsat60.github.io/imxd-staging/updates/ITM-accolades/" rel="alternate" type="text/html" title="‘Into the Manhole’ Wins Multiple Accolades" /><published>2026-04-30T00:00:00+00:00</published><updated>2026-04-30T00:00:00+00:00</updated><id>https://adityasirsat60.github.io/imxd-staging/updates/ITM-accolades</id><content type="html" xml:base="https://adityasirsat60.github.io/imxd-staging/updates/ITM-accolades/"><![CDATA[<figure class="align-center" style="width:100%;">
+  <img src="https://adityasirsat60.github.io/imxd-staging/assets/img/updates/itm_updates/ITM_lv_banner.jpg" alt="Into the Manhole - Laval Virtual Awards 2026" />
+  <figcaption><a href="https://imxd.in/projects/into-the-manhole" target="_blank" style="color:#cc9200;">Into The Manhole</a> project received the Laval Virtual Award 2026 for the category “XR for a Cause”</figcaption>
+</figure>
+
+<hr style="height:1px;border-width:0;color:#fcd5ce;background-color:#fcd5ce" />
+
+<p><br /></p>
+
+<h2 id="awards">Awards:</h2>
+<p><b><i class="fa-solid fa-trophy" style="margin-right: 0.5em; color:#cc9200;"></i><a href="https://www.instagram.com/ficci_frames/p/DH5xzpVSNFE/?img_index=2" target="_blank" style="color:#cc9200;">FICCI BAF Award 2025</a></b><br />for Best XR Short Film, India</p>
+
+<figure class="align-center" style="width:100%;">
+  <img src="https://adityasirsat60.github.io/imxd-staging/assets/img/updates/itm_updates/ITM_ficci_1.jpg" alt="Into the Manhole - FICCI Award 2025" />
+  <figcaption>Shiva Teja (Technical  Director) &amp; Ananda (Sound Designer) receiving the FICCI Award 2025</figcaption>
+</figure>
+
+<p><br /></p>
+
+<p><b><i class="fa-solid fa-trophy" style="margin-right: 0.5em; color:#cc9200;"></i><a href="https://sites.google.com/courant3d.org/site/accueil/archives/festival-c3d-2025/2025-palmar%C3%A8s" target="_blank" style="color:#cc9200;">Grand Prix Réalité Virtuelle</a></b><br />at Courant3D 2025, France</p>
+
+<figure class="third ">
+  
+    
+      <a href="/imxd-staging/assets/img/updates/itm_updates/ITM_c3d_1.jpg" title="Into the Manhole - Courant3D 2025">
+        <img src="/imxd-staging/assets/img/updates/itm_updates/ITM_c3d_1.jpg" alt="Into the Manhole - Courant3D 2025" />
+      </a>
+    
+  
+    
+      <a href="/imxd-staging/assets/img/updates/itm_updates/ITM_c3d_2.jpg" title="Into the Manhole - Courant3D 2025">
+        <img src="/imxd-staging/assets/img/updates/itm_updates/ITM_c3d_2.jpg" alt="Into the Manhole - Courant3D 2025" />
+      </a>
+    
+  
+    
+      <a href="/imxd-staging/assets/img/updates/itm_updates/ITM_c3d_3.jpg" title="Into the Manhole - Courant3D 2025">
+        <img src="/imxd-staging/assets/img/updates/itm_updates/ITM_c3d_3.jpg" alt="Into the Manhole - Courant3D 2025" />
+      </a>
+    
+  
+  
+    <figcaption>‘Into the Manhole’ was presented at Courant3D 2025 in the Compétition Réalité Virtuelle section
+</figcaption>
+  
+</figure>
+
+<p><br /></p>
+
+<p><b><i class="fa-solid fa-trophy" style="margin-right: 0.5em; color:#cc9200;"></i><a href="https://laval-virtual.com/en/the-2026-laval-virtual-awards-selection/" target="_blank" style="color:#cc9200;">Laval Virtual Award 2026</a></b><br />for the category “XR for a Cause”, France</p>
+
+<figure class="align-center" style="width:100%;">
+  <img src="https://adityasirsat60.github.io/imxd-staging/assets/img/updates/itm_updates/ITM_lv_1.jpg" alt="Into the Manhole - Laval Virtual Awards 2026" />
+  <figcaption>The directors, Abhishek &amp; Jayesh receiving the Laval Virtual Award 2026</figcaption>
+</figure>
+
+<figure class="third ">
+  
+    
+      <a href="/imxd-staging/assets/img/updates/itm_updates/ITM_lv_2.jpg" title="Into the Manhole - Laval Virtual Awards 2026">
+        <img src="/imxd-staging/assets/img/updates/itm_updates/ITM_lv_2.jpg" alt="Into the Manhole - Laval Virtual Awards 2026" />
+      </a>
+    
+  
+    
+      <a href="/imxd-staging/assets/img/updates/itm_updates/ITM_lv_3.jpg" title="Into the Manhole - Laval Virtual Awards 2026">
+        <img src="/imxd-staging/assets/img/updates/itm_updates/ITM_lv_3.jpg" alt="Into the Manhole - Laval Virtual Awards 2026" />
+      </a>
+    
+  
+    
+      <a href="/imxd-staging/assets/img/updates/itm_updates/ITM_lv_4.jpg" title="Into the Manhole - Laval Virtual Awards 2026">
+        <img src="/imxd-staging/assets/img/updates/itm_updates/ITM_lv_4.jpg" alt="Into the Manhole - Laval Virtual Awards 2026" />
+      </a>
+    
+  
+  
+    <figcaption>‘Into the Manhole’ was presented at Laval Virtual 2026 in the #Experience section
+</figcaption>
+  
+</figure>
+
+<hr style="height:1px;border-width:0;color:#fcd5ce;background-color:#fcd5ce" />
+
+<p><br /></p>
+
+<h2 id="official-selections">Official Selections:</h2>
+<ul>
+  <li>Official Selection at Courant3D 2025, France</li>
+  <li>Official Invitation at First Films Fest 2026, India</li>
+  <li>Official Selection at Laval Virtual Experiences 2026, France</li>
+  <li>Official Invitation at <a href="https://www.bisff.org/bbs/board.php?bo_table=2026_pro093eng&amp;wr_id=3" target="_blank" style="color:#cc9200;">Busan International Short Film Festival 2026</a>, South Korea</li>
+</ul>
+
+<p><br /></p>
+
+<figure class="align-center" style="width:100%;">
+  <img src="https://adityasirsat60.github.io/imxd-staging/assets/img/updates/itm_updates/ITM_bisff.jpg" alt="Into the Manhole - BISFF2026" />
+  <figcaption>Shiva Teja &amp; Ananda presented the project at Busan International Short Film Festival 2026 in South Korea</figcaption>
+</figure>
+
+<p><br /></p>
+<hr style="height:1px;border-width:0;color:#fcd5ce;background-color:#fcd5ce" />]]></content><author><name>IMXD Lab</name><email>imxdlab@gmail.com</email></author><category term="updates" /><category term="demo" /><category term="laval-virtual" /><summary type="html"><![CDATA[The VR Narrative project receives global recognition]]></summary></entry><entry><title type="html">Design for XR - Spring 2026</title><link href="https://adityasirsat60.github.io/imxd-staging/de712-course-2026" rel="alternate" type="text/html" title="Design for XR - Spring 2026" /><published>2026-02-04T00:00:00+00:00</published><updated>2026-02-04T00:00:00+00:00</updated><id>https://adityasirsat60.github.io/imxd-staging/de712-course-2026</id><content type="html" xml:base="https://adityasirsat60.github.io/imxd-staging/de712-course-2026"><![CDATA[<p><br />
+DE712 - Immersive Media Design &amp; DE324 - Digital Media Technologies
+<br />
+(9 Feb - 6 Mar 2026)
+<br /><br /></p>
+
+<h2 id="schedule">Schedule</h2>
+<p>Below is the course schedule for the three weeks and the corresponding venues.</p>
+
+<figure class="align-center" style="width:100%;">
+  <img src="https://adityasirsat60.github.io/imxd-staging\assets\img\course\de712-schedule-spring2026.png" alt="DE712 Course Schedule - Spring 2026" />
+</figure>
+
+<h2 id="updates">Updates</h2>
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 10px;"> <small>  02 Mar 2026  </small> </span></p>
+
+<p>The outcomes from this Spring 2026 are updated here: <a href="https://imxd.in/de712-showcase-2026" target="_blank">Project Showcase - Design for XR 2026</a>.</p>
+
+<hr style="height:1px;border-width:0;background-color:lightgrey;" />
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 10px;"> <small>  14 Feb 2026  </small> </span></p>
+
+<p>The talks/interaction sessions this time are:</p>
+<ol>
+  <li><strong>Making of &amp; Learnings from XR Projects (<a href="https://tanmaykuwalekar.com/starmaze" target="_blank">STARMAZE</a> &amp; <a href="https://tanmaykuwalekar.com/dive-project" target="_blank">Dive</a>)</strong>
+    <ul>
+      <li>Yashwant Rawat, Hayat Tamboli, Anumeha Patoria &amp; Tanmay Kuwalekar</li>
+      <li>Tuesday, 17 Feb, 6PM – 7PM</li>
+    </ul>
+  </li>
+  <li><strong>Lonar Project &amp; VR in Research (Effect of Biophilic Elements on Memory)</strong>
+    <ul>
+      <li>Anoushka Shome</li>
+      <li>Thursday, 19 Feb, 4PM – 5PM</li>
+    </ul>
+  </li>
+</ol>
+
+<hr style="height:1px;border-width:0;background-color:lightgrey;" />
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 10px;"> <small>  05 Feb 2025  </small> </span></p>
+
+<p>Student projects from the previous courses:</p>
+<ul>
+  <li><a href="https://imxd.in/de677-showcase-2025" target="_blank">Project Showcase - Design for VR (Elective) - Autumn 2025</a></li>
+  <li><a href="https://imxd.in/de712-showcase-2025" target="_blank">Project Showcase - Design for XR - Spring 2025</a></li>
+  <li><a href="https://imxd.in/de677-showcase-2024" target="_blank">Project Showcase - Design for VR (Elective) - Autumn 2024</a></li>
+  <li><a href="https://imxd.in/de712-showcase-2024" target="_blank">Project Showcase - Design for XR - Spring 2024</a></li>
+  <li><a href="https://imxd.in/de677-showcase-2023" target="_blank">Project Showcase - Design for VR (Elective) - Autumn 2023</a></li>
+  <li><a href="https://imxd.in/de677-showcase-2022" target="_blank">Project Showcase - Design for VR (Elective) - Autumn 2022</a></li>
+  <li><a href="https://imxd.in/de677-showcase-2021" target="_blank">Project Showcase - Design for VR (Elective) - Autumn 2021</a></li>
+</ul>
+
+<hr style="height:1px;border-width:0;background-color:lightgrey" />
+
+<p><br /></p>
+
+<h2 id="lectures---outline">Lectures - Outline</h2>
+<ol>
+  <li>History
+    <ul>
+      <li>Evolution of Communication Media</li>
+      <li>Evolution of VR</li>
+    </ul>
+  </li>
+  <li>Present
+    <ul>
+      <li>VR &amp; Technology</li>
+      <li>How &amp; Why VR Works</li>
+      <li>Understanding XR</li>
+      <li>Design Process: <br />
+a. Interactive Experiences <br />
+b. 360 / Spatial Narratives</li>
+    </ul>
+  </li>
+  <li>Future
+    <ul>
+      <li>Applications of XR</li>
+      <li>Potential of XR</li>
+    </ul>
+  </li>
+</ol>
+
+<p><br /></p>
+<hr />]]></content><author><name>IMXD Lab</name><email>imxdlab@gmail.com</email></author><category term="course" /><category term="workshop" /><category term="xr" /><summary type="html"><![CDATA[Course - Spring 2026 (9 Feb - 6 Mar 2026) - IMXD Lab, IDC School of Design, IIT Bombay]]></summary></entry><entry><title type="html">Design for VR - Autumn 2025</title><link href="https://adityasirsat60.github.io/imxd-staging/de677-course-2025" rel="alternate" type="text/html" title="Design for VR - Autumn 2025" /><published>2025-08-10T00:00:00+00:00</published><updated>2025-08-10T00:00:00+00:00</updated><id>https://adityasirsat60.github.io/imxd-staging/de677-course-2025</id><content type="html" xml:base="https://adityasirsat60.github.io/imxd-staging/de677-course-2025"><![CDATA[<p><br />
+Welcome to the course homepage of DE677 - Design for Virtual Reality.
+<br />
+(18 Aug - 29 Aug 2025)
+<br /><br /></p>
+
+<h2 id="schedule">Schedule</h2>
+<p>Below is the course schedule for the two weeks and the corresponding venues.</p>
+
+<figure class="align-center" style="width:100%;">
+  <img src="https://adityasirsat60.github.io/imxd-staging\assets\img\course\de677-schedule-autumn2025.png" alt="DE677 Course Schedule - Autumn 2025" />
+</figure>
+
+<h2 id="updates">Updates</h2>
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 10px;"> <small>  11 Aug 2025  </small> </span></p>
+
+<p>The outcomes from this Autumn 2025 course are updated here: <a href="https://imxd.in/de677-showcase-2025" target="_blank">Project Showcase - Design for VR 2025</a>.</p>
+
+<hr style="height:1px;border-width:0;background-color:lightgrey" />
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 10px;"> <small>  10 Aug 2025  </small> </span><br style="line-height: 10px" /></p>
+
+<p>The development sessions for VR and AR will be taken by <a href="https://www.linkedin.com/in/elvira-mishra-596b311a1/" target="_blank">Elvira Mishra</a>,
+<a href="https://in.linkedin.com/in/bstg" target="_blank">Shiva Teja Banda</a> and
+<a href="https://www.linkedin.com/in/aditya-sirsat-7b4653258/" target="_blank">Aditya Sirsat</a>.</p>
+
+<p>Here’s the folder <a href="https://server.imxd.in/index.php/s/fEtreNnnrNZWWY9" target="_blank">Development Tutorials - Autumn2025</a>, where you will find instructions on how to set up your systems for XR development. Note that this folder link will be accessible only within the IITB network or through the IITB VPN.</p>
+
+<hr style="height:1px;border-width:0;background-color:lightgrey;" />
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 10px;"> <small>  9 Aug 2025  </small> </span></p>
+
+<p>The invited speakers this time are:</p>
+<ol>
+  <li>Yashwant Rawat, Hayat Tamboli, Anumeha Patoria &amp; Tanmay Kuwalekar - XR Projects (<a href="https://anumehapatoria.com/starmaze" target="_blank">STARMAZE</a>, <a href="https://anumehapatoria.com/dive1000" target="_blank">Dive</a>)
+<br />Friday, 22 Aug, 4PM – 5PM</li>
+  <li>Khusboo Kumari - EaseIn: VR based patient support for MRI
+<br />Monday, 25 Aug, 11AM – 12PM</li>
+  <li>Herold P Charles (Assistant Professor, School of Design Innovation, Mahindra University) - <a href="https://hbridge.in/perspecs-perspective-taking-in-vr/" target="_blank">PERSPECS: Perspective-taking in VR</a>
+<br />Tuesday, 26 Aug, 11AM – 12PM</li>
+</ol>
+
+<hr style="height:1px;border-width:0;background-color:lightgrey;" />
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 10px;"> <small>  8 Aug 2025  </small> </span></p>
+
+<p>Student projects from the previous courses:</p>
+<ul>
+  <li><a href="https://imxd.in/de712-showcase-2025" target="_blank">Project Showcase - Design for XR - Spring 2025</a></li>
+  <li><a href="https://imxd.in/de677-showcase-2024" target="_blank">Project Showcase - Design for VR (Elective) - Autumn 2024</a></li>
+  <li><a href="https://imxd.in/de712-showcase-2024" target="_blank">Project Showcase - Design for XR - Spring 2024</a></li>
+  <li><a href="https://imxd.in/de677-showcase-2023" target="_blank">Project Showcase - Design for VR (Elective) - Autumn 2023</a></li>
+  <li><a href="https://imxd.in/de677-showcase-2022" target="_blank">Project Showcase - Design for VR (Elective) - Autumn 2022</a></li>
+  <li><a href="https://imxd.in/de677-showcase-2021" target="_blank">Project Showcase - Design for VR (Elective) - Autumn 2021</a></li>
+</ul>
+
+<hr style="height:1px;border-width:0;background-color:lightgrey" />
+
+<p><br /></p>
+
+<h2 id="lectures---outline">Lectures - Outline</h2>
+<ol>
+  <li>History
+    <ul>
+      <li>Evolution of Communication Media</li>
+      <li>Evolution of VR</li>
+    </ul>
+  </li>
+  <li>Present
+    <ul>
+      <li>VR &amp; Technology</li>
+      <li>How &amp; Why VR Works</li>
+      <li>Understanding XR</li>
+      <li>Design Process: <br />
+a. Interactive Experiences <br />
+b. 360 / Spatial Narratives</li>
+    </ul>
+  </li>
+  <li>Future
+    <ul>
+      <li>Applications of XR</li>
+      <li>Potential of XR</li>
+    </ul>
+  </li>
+</ol>
+
+<p><br /></p>
+<hr />]]></content><author><name>IMXD Lab</name><email>imxdlab@gmail.com</email></author><category term="course" /><category term="workshop" /><category term="xr" /><summary type="html"><![CDATA[Course - Autumn 2025 (18 - 29 Aug 2025) - IMXD Lab, IDC School of Design, IIT Bombay]]></summary></entry><entry><title type="html">‘Starmaze’ and ‘Maunaraagam’ at Laval Virtual 2025</title><link href="https://adityasirsat60.github.io/imxd-staging/updates/starmaze-maunaraagam-lv2025/" rel="alternate" type="text/html" title="‘Starmaze’ and ‘Maunaraagam’ at Laval Virtual 2025" /><published>2025-04-20T00:00:00+00:00</published><updated>2025-04-20T00:00:00+00:00</updated><id>https://adityasirsat60.github.io/imxd-staging/updates/starmaze-maunaraagam-lv2025</id><content type="html" xml:base="https://adityasirsat60.github.io/imxd-staging/updates/starmaze-maunaraagam-lv2025/"><![CDATA[<figure class="align-center" style="width:100%;">
+  <img src="https://adityasirsat60.github.io/imxd-staging/assets/img/updates/lv2025/fusion-lv2025-banner.jpg" alt="Students at Laval Virtual 2025" />
+  <figcaption>At Laval Virtual 2025, (From left-top clockwise) Yash Karanjavkar, Hayat Tamboli, Sidharth Goutham, Yashwant Rawat, Tanmay Kuwalekar, Anumeha Patoria, Namit Tirkey </figcaption>
+</figure>
+
+<p>Our students presented their projects ‘Starmaze’ and ‘Maunaraagam’ at the international XR event Laval Virtual 2025, France, held in April 2025. The projects were invited to participate in the <a href="https://laval-virtual.com/en/students-demo-2/" target="_blank">Student Demo Competitions</a> at the event.</p>
+
+<p>These academic projects were conceptualised, designed, developed and tested within a two-week timeframe. The prototypes were created during the two-week course ‘Design for Virtual Reality’, in the Autumn semester of 2024, under the guidance of <a href="https://www.idc.iitb.ac.in/people/jayesh-pillai/" target="_blank">Prof. Jayesh Pillai</a>.
+<br /><br /></p>
+
+<hr style="height:1px;border-width:0;background-color:#aaaaaa" />
+
+<p><br /></p>
+
+<figure class="align-center" style="width:100%;">
+  <img src="https://adityasirsat60.github.io/imxd-staging/assets/img/updates/lv2025/starmaze-poster.jpg" alt="Starmaze - Team &amp; Poster - LV2025" />
+  <figcaption>StarMaze team and game poster</figcaption>
+</figure>
+
+<p>A brief explanation of the project is presented in the video below:</p>
+
+<!-- Courtesy of embedresponsively.com //-->
+<div class="responsive-video-container">
+
+  <iframe src="https://www.youtube-nocookie.com/embed/tt2D6jd4IVA" frameborder="0" allowfullscreen=""></iframe>
+
+</div>
+
+<figcaption>Starmaze – Explainer Video</figcaption>
+
+<p>The details of the project Starmaze are documented here: <a href="https://anumehapatoria.com/starmaze" target="_blank">Starmaze</a>.</p>
+
+<p><i class="fa-solid fa-trophy" style="margin-right: 0.5em; color:#cc9200;"></i>
+Starmaze also won the best project award at India HCI 2024, in the Arts and Installation track.<br />
+<br /><br /></p>
+
+<hr style="height:1px;border-width:0;background-color:#aaaaaa" />
+
+<p><br /></p>
+
+<figure class="align-center" style="width:100%;">
+  <img src="https://adityasirsat60.github.io/imxd-staging/assets/img/updates/lv2025/maunaraagam-poster.jpg" alt="Maunaraagam - Team &amp; Poster - LV2025" />
+  <figcaption>Maunaraagam team and VR film poster</figcaption>
+</figure>
+
+<p>A brief explanation of the project is presented in the video below:</p>
+
+<!-- Courtesy of embedresponsively.com //-->
+<div class="responsive-video-container">
+
+  <iframe src="https://www.youtube-nocookie.com/embed/EXCtLHTkQno" frameborder="0" allowfullscreen=""></iframe>
+
+</div>
+
+<figcaption>Maunaraagam – Explainer Video</figcaption>
+
+<p>The details of the project Maunaraagam are documented here: <a href="https://www.behance.net/gallery/232713599/Maunaraagam-A-360-degree-VR-Music-Video" target="_blank">Maunaraagam</a>.</p>
+
+<p><i class="fa-solid fa-trophy" style="margin-right: 0.5em; color:#cc9200;"></i>
+Maunaraagam also received an Official Selection at Animela 2025.<br />
+<br /><br /></p>]]></content><author><name>IMXD Lab</name><email>imxdlab@gmail.com</email></author><category term="updates" /><category term="demo" /><category term="laval-virtual" /><summary type="html"><![CDATA[The projects were in the Student Demo Competitions.]]></summary></entry><entry><title type="html">VR Filmmaking - IIT Jodhpur - Spring 2025</title><link href="https://adityasirsat60.github.io/imxd-staging/workshop-iitj-2025" rel="alternate" type="text/html" title="VR Filmmaking - IIT Jodhpur - Spring 2025" /><published>2025-03-17T00:00:00+00:00</published><updated>2025-03-17T00:00:00+00:00</updated><id>https://adityasirsat60.github.io/imxd-staging/worshop-iiitj</id><content type="html" xml:base="https://adityasirsat60.github.io/imxd-staging/workshop-iitj-2025"><![CDATA[<p><br />
+<small>17 - 28 Mar 2025
+<br />
+Course Instructors: Jayesh Pillai &amp; Ananda Bathena</small> 
+<br /><br /></p>
+
+<h3 id="objectives">Objectives</h3>
+<ul>
+  <li>Understanding the process of VR filmmaking.</li>
+  <li>Creating a live-action VR narrative that can be experienced using a headset.</li>
+</ul>
+
+<p><br /></p>
+
+<h3 id="vr-films">VR Films</h3>
+<p>Below are the outcomes from the 2-week workshop.</p>
+
+<hr />
+
+<p><br /></p>
+
+<h2 class="as-h1" id="dont-look-back">Don’t Look Back</h2>
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 7px;"> <small>  Bhoomika Hegde, Komal Sriram, Meghna Adak, Swaraj Kadam  </small> </span></p>
+
+<figure class="align-center" style="width:100%;">
+<img src="https://adityasirsat60.github.io/imxd-staging\assets\img\projects\course-outcomes\2025_VRFilmmakingIITJodhpur\team_1.jpg" alt="Kalesh" />
+</figure>
+
+<h3 id="synopsis">Synopsis</h3>
+<p><i>As four friends set out to catch a prankster, things take a different turn, leading them to something unexpected.</i></p>
+
+<p><small>Experience: Sitting - Revolving Chair</small></p>
+
+<p><br /></p>
+<hr style="height:1px;border-width:0;background-color:lightgrey" />
+
+<p><br /></p>
+
+<h2 class="as-h1" id="life-goes-on">Life Goes On</h2>
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 7px;"> <small>  Aakarsh Borah, Jayesh Baidya, Nischay Choudhary, Ravi Ranjan, Uttaran Gogoi  </small> </span></p>
+
+<figure class="align-center" style="width:100%;">
+<img src="https://adityasirsat60.github.io/imxd-staging\assets\img\projects\course-outcomes\2025_VRFilmmakingIITJodhpur\team_2.jpg" alt="Coma ka Trauma" />
+</figure>
+
+<h3 id="synopsis-1">Synopsis</h3>
+<p><i>An expressive student, once full of life, finds himself blending into the crowd and losing his spark. Our perspectives shift between his vibrant past and spiritless present. When he eventually faces two paths, one dark and one hopeful, what will he choose?</i></p>
+
+<p><small>Experience: Sitting - Revolving Chair</small></p>
+
+<p><br /></p>
+<hr style="height:1px;border-width:0;background-color:lightgrey" />
+
+<p><br /></p>
+
+<h2 class="as-h1" id="ek-din">Ek Din</h2>
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 7px;"> <small>  Anshul Sharma, Bhavika Shukla, Nimisha Biswas, Ritwik Kar  </small> </span></p>
+
+<figure class="align-center" style="width:100%;">
+<img src="https://adityasirsat60.github.io/imxd-staging\assets\img\projects\course-outcomes\2025_VRFilmmakingIITJodhpur\team_3.jpg" alt="The Distance Between Us" />
+</figure>
+
+<h3 id="synopsis-2">Synopsis</h3>
+<p><i>On the 5th anniversary of a life-altering event, two old friends, Robin and Vanya, find themselves weighed down by unresolved emotions and a fractured bond. Once inseparable, time and tragedy have left scars that have not fully healed.<br /><br />As they revisit the familiar halls where their friendship began, old memories, laughter, and unspoken emotions resurface. With tensions still lingering, they must face what drove them apart and decide if healing is still possible.<br /><br />“Ek Din” is a heartfelt tale of friendship, guilt, and the journey toward forgiveness.</i></p>
+
+<p><small>Experience: Sitting - Revolving Chair</small></p>
+
+<p><br /></p>
+<hr style="height:1px;border-width:0;background-color:lightgrey" />
+
+<p><br /></p>
+
+<h2 class="as-h1" id="astitva">Astitva</h2>
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 7px;"> <small>  Jolly Basumatary, Mariya Rabbani, Mukesh Pandit, Vishakha Gehlot  </small> </span></p>
+
+<figure class="align-center" style="width:100%;">
+<img src="https://adityasirsat60.github.io/imxd-staging\assets\img\projects\course-outcomes\2025_VRFilmmakingIITJodhpur\team_4.jpg" alt="Ananta" />
+</figure>
+
+<h3 id="synopsis-3">Synopsis</h3>
+<p><i>Set in a rural Rajasthani village, the film follows Radha, a pregnant mother of three daughters, who is forced into a horrifying ritual by her own family. As oppression tightens around her, she makes a devastating choice — one that becomes both a sacrifice and a final cry for existence.<br /><br />“Astitva” immerses viewers in the brutal reality of gender-based violence, while echoing the silent strength of a mother’s love and a woman’s fading identity.</i></p>
+
+<p><small>Experience: Lying down</small></p>
+
+<p><br /></p>
+<hr style="height:1px;border-width:0;background-color:lightgrey" />
+
+<p><br /></p>
+
+<h2 class="as-h1" id="who-vr">Who VR</h2>
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 7px;"> <small>  Srijith D Raj, Edwin Meleth, Nidhin Martin, Daniel Pushparaj  </small> </span></p>
+
+<figure class="align-center" style="width:100%;">
+<img src="https://adityasirsat60.github.io/imxd-staging\assets\img\projects\course-outcomes\2025_VRFilmmakingIITJodhpur\team_5.jpg" alt="Sangharsh" />
+</figure>
+
+<h3 id="synopsis-4">Synopsis</h3>
+<p><i>The protagonist’s life is a series of missed connections—always a step out of sync. But when a sarcastic interviewer challenges his solitude, He begins to question everything he thought he knew about belonging.<br /><br />Is loneliness really the enemy? Or could it be the key to truly finding yourself?<br /><br />In this darkly comedic journey of self-discovery, one man learns that standing apart might be the best way to fit in.</i></p>
+
+<p><small>Experience: Sitting - Revolving Chair</small></p>
+
+<p><br /></p>
+<hr style="height:1px;border-width:0;background-color:lightgrey" />
+
+<p><br /></p>
+
+<h2 class="as-h1" id="dilemma">Dilemma</h2>
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 7px;"> <small>  Anirudh Singh, Apurva Khandare, Kashish Singh  </small> </span></p>
+
+<figure class="align-center" style="width:100%;">
+<img src="https://adityasirsat60.github.io/imxd-staging\assets\img\projects\course-outcomes\2025_VRFilmmakingIITJodhpur\team_6.jpg" alt="Nazar" />
+</figure>
+
+<h3 id="synopsis-5">Synopsis</h3>
+<p><i>Rahul is struggling to come to terms with the recent death of his estranged father. Set entirely inside a parked car, the viewer experiences the story from the perspective of the passenger seat, witnessing Rahul’s emotional unravelling in real-time.<br /><br />Dilemma is a deeply emotional one-shot VR short film that takes one through Rahul’s struggle, hoping to leave the viewer with a lingering sense of reflection on the complexities of family, forgiveness, and the hidden stories that shape our perceptions of those we love.</i></p>
+
+<p><small>Experience: Sitting - Static Chair</small></p>
+
+<p><br /></p>
+<hr style="height:1px;border-width:0;background-color:lightgrey" />
+
+<p><br /></p>
+
+<h2 class="as-h1" id="forever-mine">Forever Mine!</h2>
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 7px;"> <small>  Arushi Soni, Jhansi G., Ravi Gupta, Sakshi Nimje  </small> </span></p>
+
+<figure class="align-center" style="width:100%;">
+<img src="https://adityasirsat60.github.io/imxd-staging\assets\img\projects\course-outcomes\2025_VRFilmmakingIITJodhpur\team_7.jpg" alt="Aankhon Dekhi" />
+</figure>
+
+<h3 id="synopsis-6">Synopsis</h3>
+<p><i>Neha follows the treasure hunt that her boyfriend has planned on Valentine’s Day. But everything is not how it looks from her perspective, and little does she know what’s written in her fate.</i></p>
+
+<p><small>Experience: Standing</small></p>
+
+<p><br /></p>
+<hr />
+
+<p><br />
+See past works of students, from this course:
+<br />• <a href="https://imxd.in/workshop-iitj-2024" target="_blank">VR Filmmaking - Spring 2024</a>.</p>]]></content><author><name>IMXD Lab</name><email>imxdlab@gmail.com</email></author><category term="workshop" /><category term="course" /><category term="vr-film" /><category term="iitj" /><summary type="html"><![CDATA[2-Week Workshop/Course on VR Filmmaking - IMXD Lab, IDC School of Design, IIT Bombay]]></summary></entry><entry><title type="html">Design for XR - Spring 2025</title><link href="https://adityasirsat60.github.io/imxd-staging/de712-course-2025" rel="alternate" type="text/html" title="Design for XR - Spring 2025" /><published>2025-02-01T00:00:00+00:00</published><updated>2025-02-01T00:00:00+00:00</updated><id>https://adityasirsat60.github.io/imxd-staging/de712-course-2025</id><content type="html" xml:base="https://adityasirsat60.github.io/imxd-staging/de712-course-2025"><![CDATA[<p><br />
+DE712 - Immersive Media Design &amp; DE324 - Digital Media Technologies
+<br />
+(10 Feb - 07 Mar 2025)
+<br /><br /></p>
+
+<h2 id="schedule">Schedule</h2>
+<p>Below is the course schedule for the three weeks and the corresponding venues.</p>
+
+<figure class="align-center" style="width:100%;">
+  <img src="https://adityasirsat60.github.io/imxd-staging\assets\img\course\de712-schedule-spring2025.png" alt="DE712 Course Schedule - Spring 2025" />
+</figure>
+
+<h2 id="updates">Updates</h2>
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 10px;"> <small>  06 Mar 2025  </small> </span></p>
+
+<p>The outcomes from this Spring 2025 course can be found here: <a href="https://imxd.in/de712-showcase-2025" target="_blank">Project Showcase - Design for XR 2025</a>.</p>
+
+<hr style="height:1px;border-width:0;background-color:lightgrey" />
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 10px;"> <small>  05 Feb 2025  </small> </span></p>
+
+<p>The invited speakers this time are:</p>
+<ol>
+  <li>Anumeha Patoria &amp; Tanmay Kuwalekar - “Project StarMaze”
+<br />18 Feb, 3PM — 3:30PM</li>
+  <li>Hayat Tamboli &amp; Yashwant Rawat - “VR projects at Arts et Métiers ParisTech”
+<br />18 Feb, 3:30PM — 4:30PM</li>
+  <li>Karan Tanna &amp; Vinay Kumar - “Project Fusion”
+<br />18 Feb, 5PM — 6PM</li>
+</ol>
+
+<hr style="height:1px;border-width:0;background-color:lightgrey;" />
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 10px;"> <small>  05 Feb 2025  </small> </span></p>
+
+<p>Student projects from the previous courses:</p>
+<ul>
+  <li><a href="https://imxd.in/de677-showcase-2024" target="_blank">Project Showcase - Design for VR (Elective) - Autumn 2024</a></li>
+  <li><a href="https://imxd.in/de712-showcase-2024" target="_blank">Project Showcase - Design for XR - Spring 2024</a></li>
+  <li><a href="https://imxd.in/de677-showcase-2023" target="_blank">Project Showcase - Design for VR (Elective) - Autumn 2023</a></li>
+  <li><a href="https://imxd.in/de677-showcase-2022" target="_blank">Project Showcase - Design for VR (Elective) - Autumn 2022</a></li>
+  <li><a href="https://imxd.in/de677-showcase-2021" target="_blank">Project Showcase - Design for VR (Elective) - Autumn 2021</a></li>
+</ul>
+
+<hr style="height:1px;border-width:0;background-color:lightgrey" />
+
+<p><br /></p>
+
+<h2 id="lectures---outline">Lectures - Outline</h2>
+<ol>
+  <li>History
+    <ul>
+      <li>Evolution of Communication Media</li>
+      <li>Evolution of VR</li>
+    </ul>
+  </li>
+  <li>Present
+    <ul>
+      <li>VR &amp; Technology</li>
+      <li>How &amp; Why VR Works</li>
+      <li>Understanding XR</li>
+      <li>Design Process: <br />
+a. Interactive Experiences <br />
+b. 360 / Spatial Narratives</li>
+    </ul>
+  </li>
+  <li>Future
+    <ul>
+      <li>Applications of XR</li>
+      <li>Potential of XR</li>
+    </ul>
+  </li>
+</ol>
+
+<p><br /></p>
+<hr />]]></content><author><name>IMXD Lab</name><email>imxdlab@gmail.com</email></author><category term="course" /><category term="workshop" /><category term="xr" /><summary type="html"><![CDATA[Course - Spring 2025 (10 Feb - 07 Mar 2025) - IMXD Lab, IDC School of Design, IIT Bombay]]></summary></entry><entry><title type="html">Design for VR - Autumn 2024</title><link href="https://adityasirsat60.github.io/imxd-staging/de677-course-2024" rel="alternate" type="text/html" title="Design for VR - Autumn 2024" /><published>2024-08-26T00:00:00+00:00</published><updated>2024-08-26T00:00:00+00:00</updated><id>https://adityasirsat60.github.io/imxd-staging/de677-course-2024</id><content type="html" xml:base="https://adityasirsat60.github.io/imxd-staging/de677-course-2024"><![CDATA[<p><br />
+Welcome to the course homepage of DE677 - Design for Virtual Reality.
+<br />
+(26 Aug - 06 Sep 2024)
+<br /><br /></p>
+
+<h2 id="schedule">Schedule</h2>
+<p>Below is the course schedule for the two weeks and the corresponding venues.</p>
+
+<figure class="align-center" style="width:100%;">
+  <img src="https://adityasirsat60.github.io/imxd-staging\assets\img\course\de677-schedule-autumn2024.png" alt="DE677 Course Schedule - Autumn 2024" />
+</figure>
+
+<h2 id="updates">Updates</h2>
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 10px;"> <small>  05 Sep 2024  </small> </span></p>
+
+<p>The outcomes from this Autumn 2024 course can be found here: <a href="https://imxd.in/de677-showcase-2024" target="_blank">Project Showcase - Design for VR 2024</a>.</p>
+
+<hr style="height:1px;border-width:0;background-color:lightgrey" />
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 10px;"> <small>  24 Aug 2024  </small> </span><br style="line-height: 10px" /></p>
+
+<p>Visit the <a href="https://rishivanukuru.notion.site/Intro-to-XR-Dev-Spring-2024-84a40bd1bc0d4197af02fa8c83d18e4f" target="_blank">Companion Page</a> “Intro to XR Dev” created by <a href="https://rishivanukuru.com/" target="_blank">Rishi Vanukuru</a>, where you will find instructions on how to set up your systems for XR development.</p>
+
+<p>The development sessions for VR and AR will be taken by <a href="https://www.linkedin.com/in/elvira-mishra-596b311a1/" target="_blank">Elvira Mishra</a> and 
+<a href="https://in.linkedin.com/in/bstg" target="_blank">Shiva Teja Banda</a>.</p>
+
+<hr style="height:1px;border-width:0;background-color:lightgrey;" />
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 10px;"> <small>  24 Aug 2024  </small> </span></p>
+
+<p>The invited speakers this time are:</p>
+<ol>
+  <li><a href="https://www.linkedin.com/in/herold-pc/" target="_blank">Herold P Charles</a> (PhD Scholar, Education Technology, IIT Bombay)
+<br />Friday, 30 Aug, 2:30PM – 3:30PM</li>
+  <li><a href="https://www.linkedin.com/in/gvmathur/" target="_blank">Gaurav Mathur</a> (Solutions Architect - Epic Games)
+<br />Thursday, 5 Sep, 11:00AM – 12:00PM</li>
+</ol>
+
+<hr style="height:1px;border-width:0;background-color:lightgrey;" />
+
+<p><span style="padding: 0px 0px 4px 0px; background-color: #eeeeee; color: #444444; border-radius: 10px;"> <small>  20 Aug 2024  </small> </span></p>
+
+<p>Student projects from the previous courses:</p>
+<ul>
+  <li><a href="https://imxd.in/de712-showcase-2024" target="_blank">Project Showcase - Design for XR - Spring 2024</a></li>
+  <li><a href="https://imxd.in/de677-showcase-2023" target="_blank">Project Showcase - Design for VR (Elective) - Autumn 2023</a></li>
+  <li><a href="https://imxd.in/de677-showcase-2022" target="_blank">Project Showcase - Design for VR (Elective) - Autumn 2022</a></li>
+  <li><a href="https://imxd.in/de677-showcase-2021" target="_blank">Project Showcase - Design for VR (Elective) - Autumn 2021</a></li>
+</ul>
+
+<hr style="height:1px;border-width:0;background-color:lightgrey" />
+
+<p><br /></p>
+
+<h2 id="lectures---outline">Lectures - Outline</h2>
+<ol>
+  <li>History
+    <ul>
+      <li>Evolution of Communication Media</li>
+      <li>Evolution of VR</li>
+    </ul>
+  </li>
+  <li>Present
+    <ul>
+      <li>VR &amp; Technology</li>
+      <li>How &amp; Why VR Works</li>
+      <li>Understanding XR</li>
+      <li>Design Process: <br />
+a. Interactive Experiences <br />
+b. 360 / Spatial Narratives</li>
+    </ul>
+  </li>
+  <li>Future
+    <ul>
+      <li>Applications of XR</li>
+      <li>Potential of XR</li>
+    </ul>
+  </li>
+</ol>
+
+<p><br /></p>
+<hr />]]></content><author><name>IMXD Lab</name><email>imxdlab@gmail.com</email></author><category term="course" /><category term="workshop" /><category term="xr" /><summary type="html"><![CDATA[Course - Autumn 2024 (26 Aug - 06 Sep 2024) - IMXD Lab, IDC School of Design, IIT Bombay]]></summary></entry></feed>

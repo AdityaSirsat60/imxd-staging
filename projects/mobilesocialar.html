@@ -1,0 +1,769 @@
+<!doctype html>
+<!--
+  Minimal Mistakes Jekyll Theme 4.17.2 by Michael Rose
+  Copyright 2013-2019 Michael Rose - mademistakes.com | @mmistakes
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE
+-->
+<html lang="en" class="no-js">
+  <head><meta name="robots" content="noindex, nofollow">
+
+    <meta charset="utf-8">
+
+<!-- begin _includes/seo.html --><title>Mobile Social AR - IMXD Lab</title>
+<meta name="description" content="Remote AR Collaboration - IMXD Lab, IDC School of Design, IIT Bombay">
+
+
+  <meta name="author" content="IMXD Lab">
+
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="IMXD Lab">
+<meta property="og:title" content="Mobile Social AR">
+<meta property="og:url" content="https://adityasirsat60.github.io/imxd-staging/projects/mobilesocialar">
+
+
+  <meta property="og:description" content="Remote AR Collaboration - IMXD Lab, IDC School of Design, IIT Bombay">
+
+
+
+  <meta property="og:image" content="https://adityasirsat60.github.io/imxd-staging/assets/img/projects/socialAR/socialAR_thumbnail.jpg">
+
+
+
+
+
+
+
+  <meta property="article:published_time" content="2020-09-01T00:00:00+00:00">
+
+
+
+
+
+  
+
+  
+
+
+<link rel="canonical" href="https://adityasirsat60.github.io/imxd-staging/projects/mobilesocialar">
+
+
+
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    
+      "@type": "ResearchOrganization",
+      "name": "IMXD Lab",
+      "alternateName": "Immersive Media Experience Design Lab",
+      "url": "https://adityasirsat60.github.io/imxd-staging/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "IDC School of Design, IIT Bombay",
+        "url": "https://www.idc.iitb.ac.in/",
+        "parentOrganization": {
+          "@type": "CollegeOrUniversity",
+          "name": "Indian Institute of Technology Bombay",
+          "url": "https://www.iitb.ac.in/"
+        }
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Mumbai",
+        "addressRegion": "Maharashtra",
+        "addressCountry": "IN"
+      },
+      "logo": "https://adityasirsat60.github.io/imxd-staging/assets/img/imxd-share.jpg",
+      "sameAs": ["https://www.linkedin.com/company/imxd-lab/","https://www.youtube.com/channel/UCxd5Sh7w0gD1sHfzug4ChDA","https://github.com/vratidc"]
+    
+  }
+</script>
+
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "Mobile Social AR",
+    "url": "https://adityasirsat60.github.io/imxd-staging/projects/mobilesocialar",
+    "image": "https://adityasirsat60.github.io/imxd-staging/assets/img/projects/socialAR/socialAR_thumbnail.jpg",
+    "description": "Remote AR Collaboration - IMXD Lab, IDC School of Design, IIT Bombay",
+    "dateCreated": "2020",
+    "keywords": "AR, Research",
+    "creator": [{ "@type": "Person", "name": "Amarnath Murugan" },{ "@type": "Person", "name": "Rishi Vanukuru" },{ "@type": "Person", "name": "Amal Dev" },{ "@type": "Person", "name": "Pratiti Sarkar" },{ "@type": "Person", "name": "Jayesh Pillai" }],
+    "producer": {
+      "@type": "ResearchOrganization",
+      "name": "IMXD Lab, IDC School of Design, IIT Bombay",
+      "url": "https://adityasirsat60.github.io/imxd-staging/"
+    }
+  }
+</script>
+
+
+
+
+
+
+<!-- end _includes/seo.html -->
+
+
+<link href="/imxd-staging/feed.xml" type="application/atom+xml" rel="alternate" title="IMXD Lab Feed">
+
+<!-- FONTS -->
+
+<link href="https://fonts.googleapis.com/css?family=Open+Sans&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Mukta&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Fira+Sans&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Fira+Code&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans|IBM+Plex+Serif&display=swap" rel="stylesheet">
+
+<!-- https://t.co/dKP3o1e -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+</script>
+
+<!-- For all browsers -->
+<link rel="stylesheet" href="/imxd-staging/assets/css/main.css">
+
+<meta name="theme-color" content="#008055">
+<link rel="icon" sizes="192x192" href="/imxd-staging/assets/img/favicons/IMXD_Favicon_1.png">
+
+<!--[if IE]>
+  <style>
+    /* old IE unsupported flexbox fixes */
+    .greedy-nav .site-title {
+      padding-right: 3em;
+    }
+    .greedy-nav button {
+      position: absolute;
+      top: 0;
+      right: 0;
+      height: 100%;
+    }
+  </style>
+<![endif]-->
+
+
+  
+    
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+  
+    
+    <script src="https://unpkg.com/isotope-layout@3.0.6/dist/isotope.pkgd.min.js"></script>
+  
+    
+    <script src="https://aframe.io/releases/1.0.4/aframe.min.js"></script>
+  
+
+
+    <!-- start custom head snippets -->
+
+
+
+<!-- insert favicons. use https://realfavicongenerator.net/ -->
+
+<!-- end custom head snippets -->
+
+
+  </head>
+
+  <body class="layout--projects">
+    <nav class="skip-links">
+  <h2 class="screen-reader-text">Skip links</h2>
+  <ul>
+    <li><a href="#site-nav" class="screen-reader-shortcut">Skip to primary navigation</a></li>
+    <li><a href="#main" class="screen-reader-shortcut">Skip to content</a></li>
+    <li><a href="#footer" class="screen-reader-shortcut">Skip to footer</a></li>
+  </ul>
+</nav>
+
+    <!--[if lt IE 9]>
+<div class="notice--danger align-center" style="margin: 0;">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience.</div>
+<![endif]-->
+
+    
+
+<div class="masthead">
+    <div class="masthead__inner-wrap">
+        <div class="masthead__menu">
+            <nav id="site-nav" class="new-nav">
+
+                
+
+
+                
+                <a class="site-logo" href="/imxd-staging/"><img src="https://vratidc.github.io/assets/img/imxd-logo-nb.png" alt="IMXD Lab"></a>
+                
+
+
+                
+
+
+                <ul class="visible-links">
+                    
+                    <li class="dropdown ">
+                        <a class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Works <i class="fa fa-caret-down fa-sm" aria-hidden="true"></i><span class="caret"></span></a>
+                        <ul class="dropdown-content">
+                            
+                            <li>
+                                <a href="/imxd-staging/projects"> Projects</a>
+                            </li>
+                            
+                            <li>
+                                <a href="/imxd-staging/publications"> Publications</a>
+                            </li>
+                            
+                            <li>
+                                <a href="/imxd-staging/activities"> Activities</a>
+                            </li>
+                            
+                        </ul>
+                    </li>
+                    
+                    
+                    
+                    <li class="masthead__menu-item">
+                        <a href="/imxd-staging/updates/">Updates</a>
+                    </li>
+                    
+                    
+                    
+                    <li class="masthead__menu-item">
+                        <a href="/imxd-staging/people">People</a>
+                    </li>
+                    
+                    
+                    
+                    <li class="masthead__menu-item">
+                        <a href="/imxd-staging/about">About</a>
+                    </li>
+                    
+                    
+                    
+                    <li class="masthead__menu-item">
+                        <a href="/imxd-staging/contact">Contact</a>
+                    </li>
+                    
+                    
+                </ul>
+
+                <ul class="hidden-links hidden" id="dropdown-links">
+                    
+                    <li class="dropdown active">
+                        <ul class="dropdown-content">
+                            
+                            <li>
+                                <a href="/imxd-staging/projects"> Projects</a>
+                            </li>
+                            
+                            <li>
+                                <a href="/imxd-staging/publications"> Publications</a>
+                            </li>
+                            
+                            <li>
+                                <a href="/imxd-staging/activities"> Activities</a>
+                            </li>
+                            
+                        </ul>
+                    </li>
+                    
+                    
+                    
+                    <li class="masthead__menu-item">
+                        <a href="/imxd-staging/updates/">Updates</a>
+                    </li>
+                    
+                    
+                    
+                    <li class="masthead__menu-item">
+                        <a href="/imxd-staging/people">People</a>
+                    </li>
+                    
+                    
+                    
+                    <li class="masthead__menu-item">
+                        <a href="/imxd-staging/about">About</a>
+                    </li>
+                    
+                    
+                    
+                    <li class="masthead__menu-item">
+                        <a href="/imxd-staging/contact">Contact</a>
+                    </li>
+                    
+                    
+                </ul>
+
+
+                <button class="new-nav__toggle" id="dropdown-button" type="button">
+                    <span class="visually-hidden">Toggle menu</span>
+                    <div class="navicon" id="dropdown-button-logo" type="button-logo"></div>
+                </button>
+            </nav>
+        </div>
+    </div>
+</div>
+
+
+<script>
+    var dropdown = document.getElementById("dropdown-links");
+    var button = document.getElementById("dropdown-button");
+    var buttonlogo = document.getElementById("dropdown-button-logo");
+    button.onclick = function() {
+
+        if (dropdown.className === "hidden-links hidden") {
+            dropdown.className = "hidden-links visible";
+        } else {
+            dropdown.className = "hidden-links hidden";
+        }
+
+        console.log("Dropped");
+    }
+
+    buttonlogo.onclick = function() {
+
+        if (dropdown.className === "hidden-links hidden") {} else {}
+
+    }
+
+
+
+    window.onclick = function(event) {
+
+        if (event.target != dropdown && event.target != button && event.target != buttonlogo) {
+            console.log("Window Click");
+
+            if (dropdown.className === "hidden-links visible") {
+                dropdown.className = "hidden-links hidden";
+            }
+        }
+    }
+
+</script>
+
+
+    <div class="initial-content">
+      
+
+
+
+<div id="main" role="main" class="">
+
+    <article class="page" itemscope itemtype="https://schema.org/CreativeWork">
+        
+        <meta itemprop="headline" content="Mobile Social AR">
+        
+        <meta itemprop="description" content="Remote AR Collaboration">
+        
+        <meta itemprop="datePublished" content="2020-09-01T00:00:00+00:00">
+
+        <div class="page__inner-wrap">
+            
+            
+            <header>
+
+                <h1 id="page-title" class="page__title" itemprop="headline">Mobile Social AR
+</h1>
+
+
+            </header>
+            
+
+            <section class="page__content" itemprop="text">
+                
+
+                
+                <div class=>
+                    <p class="project_team_members">Amarnath Murugan | Rishi Vanukuru | Amal Dev | Pratiti Sarkar | Jayesh Pillai</p>
+                </div>
+                
+
+                
+
+                <figure class="align-center" style="width:100%;">
+  <img loading="lazy" src="https://adityasirsat60.github.io/imxd-staging/assets/img/projects/socialAR/socialAR_banner.jpg" alt="A remote AR session" />
+</figure>
+
+<p>Hoping to address some of the challenges imposed by the pandemic on education, we have been adapting our work on the <a href="/imxd-staging/projects/scholar" target="_blank">ScholAR</a> project (that focused on physical classrooms) to better support remote learning. While doing so, we have also been presented with interesting design challenges that extend beyond educational use cases, as not much research has explored the use of mobile AR to enable remote collaboration.</p>
+
+<p><br /></p>
+
+<h2 id="introduction">Introduction</h2>
+
+<p>The COVID-19 pandemic has forced all communication online, and video conferencing is currently the primary tool for synchronous remote activities. While the medium has improved considerably over the course of the lockdown, video calls sorely lack the spatial and social dynamics of physical, in-person interactions. This problem is addressed to some extent by more immersive alternatives that make use of head-mounted Virtual and Augmented Reality displays, but such options are still quite inaccessible and unscalable at present.</p>
+
+<p>Mobile Augmented Reality could serve as an ideal midpoint–a medium that can support some of the spatial, immersive interactions in more high fidelity XR experiences, while also being available to many more people, given the increasing number of mobile devices that are capable of markerless AR.</p>
+
+<p>Through this project, we are exploring the use of mobile social AR experiences to support remote learning and collaboration.</p>
+
+<figure class="half ">
+  
+    
+      <img loading="lazy" src="/imxd-staging/assets/img/projects/socialAR/socialAR_screen1.gif" alt="Social AR 1" />
+    
+  
+    
+      <img loading="lazy" src="/imxd-staging/assets/img/projects/socialAR/socialAR_screen2.gif" alt="Social AR 2" />
+    
+  
+  
+    <figcaption>IDC Students using our first prototype
+</figcaption>
+  
+</figure>
+
+<p>As an offshoot from the ScholAR project, our first prototype focused on creating a virtual classroom where the teacher is able to control a shared AR artefact and teach concepts to students who are spatially present in the virtual space. Visual cues &amp; spatial audio were added to give a better sense of other users’ relative position. Depending on the active artifact, the users could place a marker or draw on top, and these interactions are reflected for everyone in the session. We had conducted preliminary tests with students from our department to better understand the opportunities and challenges that arise as a consequence.</p>
+
+<!-- Courtesy of embedresponsively.com //-->
+<div class="responsive-video-container">
+
+  <iframe src="https://www.youtube-nocookie.com/embed/FhA2svVtDHk" frameborder="0" allowfullscreen=""></iframe>
+
+</div>
+
+<figcaption>Explainer video - Remote collaboration in AR - Teacher + multiple students interaction</figcaption>
+<p><br /></p>
+
+<h2 id="research-directions">Research Directions</h2>
+
+<p>While there is a huge body of work on collaboration and remote communication in mixed and virtual reality, their design ideas and findings may not be directly applicable to mobile AR, due to its lower level of immersion, and the affordances of the technology itself. From our initial tests, we have identified the following directions to focus on, in order to establish guidelines for creating better mobile social AR experiences.</p>
+
+<div class="ulist">
+  <ul>
+    <li>
+      <p><strong>Social Presence:</strong> This refers to the extent to which a user feels that another person is actually ‘present’ in a shared virtual space. Higher social presence is important for the participants to establish a rapport and communicate effectively. We plan to compare the level of social presence in mobile AR and other mediums of communication.</p>
+    </li>
+    <li>
+      <p><strong>Representation:</strong> The characteristics of the avatar used in a virtual space also influence the possible interactions in that space. The challenge in the case of mobile AR is that the only information available to gauge a user’s pose is the handheld device’s position and orientation, as opposed to their head’s position &amp; orientation when using Head Mounted Displays (which might also have individual controllers for each hand). We explore an avatar space that compares avatars that vary both in visual and behavioural fidelity to understand how they affect perception and presence.</p>
+    </li>
+  </ul>
+
+  <figure class="align-center" style="width:100%;">
+  <img loading="lazy" src="https://adityasirsat60.github.io/imxd-staging\assets\img\projects\socialAR\avatarspacereduced.png" alt="ScholAR School" />
+  <figcaption>Proposed avatar space</figcaption>
+</figure>
+
+  <ul>
+    <li>
+      <p><strong>Interaction techniques:</strong> Having a shared virtual space in mobile AR brings up new challenges in handling interactions. For example, identifying metaphors for disabling audio and video, personal chat, among breakout rooms among others.</p>
+    </li>
+    <li>
+      <p><strong>Applications to Education:</strong> The goal of recreating a classroom through AR is central to this project, so we will be investigating the efficacy of this medium in comparison to the status quo of group video calls, and attempt to identify topics and scenarios best suited for such an AR platform.</p>
+    </li>
+  </ul>
+
+</div>
+
+<h2 id="publications">Publications</h2>
+
+<ul>
+  <li>Murugan A., Vanukuru R., and Pillai J.S. (2021). Towards Avatars for Remote Communication using Mobile Augmented Reality, in: IEEEVR 2021 (In press) <a href="/imxd-staging/publications/ar-avatar-ieeevr2021/">View publication</a></li>
+</ul>
+
+
+
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+
+                
+            </section>
+            
+
+            <footer class="page__meta">
+                
+
+            </footer>
+
+
+
+        </div>
+
+
+    </article>
+
+
+</div>
+
+    </div>
+
+    
+
+    <div id="footer" class="page__footer">
+      <footer>
+        <!-- start custom footer snippets -->
+
+<!-- end custom footer snippets -->
+        
+<div class="page__footer-links"><a href="/imxd-staging/projects">Projects</a><span class="footer-sep" aria-hidden="true">•</span><a href="/imxd-staging/publications">Publications</a><span class="footer-sep" aria-hidden="true">•</span><a href="/imxd-staging/activities">Activities</a><span class="footer-sep" aria-hidden="true">•</span><a href="/imxd-staging/updates/">Updates</a><span class="footer-break footer-break--mobile" aria-hidden="true"></span><span class="footer-sep" aria-hidden="true">•</span><a href="/imxd-staging/openings">Openings</a><span class="footer-break footer-break--desktop" aria-hidden="true"></span><span class="footer-sep footer-sep--mobile" aria-hidden="true">•</span><a href="/imxd-staging/contact">Contact</a><span class="footer-sep" aria-hidden="true">•</span><a href="/imxd-staging/sites">Internal Sites</a><span class="footer-break footer-break--mobile" aria-hidden="true"></span><span class="footer-sep" aria-hidden="true">•</span><a href="http://www.idc.iitb.ac.in/" target="_blank">IDC School of Design</a><span class="footer-sep" aria-hidden="true">•</span><a href="http://www.iitb.ac.in/" target="_blank">IIT Bombay</a></div>
+
+<br>
+
+<div class="page__footer-follow">
+<a href="https://www.linkedin.com/company/imxd-lab/" target="_blank" itemprop="sameAs" rel="nofollow noopener noreferrer" title="LinkedIn">
+	<i class="fab fa-linkedin-in fa-fw" aria-hidden="true"></i>
+</a>
+<span class="footer-sep" aria-hidden="true">•</span><a href="https://www.youtube.com/channel/UCxd5Sh7w0gD1sHfzug4ChDA" target="_blank" itemprop="sameAs" rel="nofollow noopener noreferrer" title="YouTube">
+	<i class="fab fa-youtube fa-fw" aria-hidden="true"></i>
+</a>
+<span class="footer-sep" aria-hidden="true">•</span><a href="https://github.com/vratidc" target="_blank" itemprop="sameAs" rel="nofollow noopener noreferrer" title="GitHub">
+	<i class="fab fa-github fa-fw" aria-hidden="true"></i>
+</a>
+</div>
+
+<br>
+
+<div class="page__footer-copyright">&copy; IMXD 2026
+
+</div>
+
+<div class="page__footer-credits">
+    Powered by <a href="https://jekyllrb.com" target="_blank" rel="nofollow">Jekyll</a>, <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" target="_blank" rel="nofollow">Minimal Mistakes</a> &amp; <a href="https://aframe.io/" target="_blank" rel="nofollow">A-Frame</a>.
+</div>
+
+
+      </footer>
+    </div>
+
+    
+  <script src="/imxd-staging/assets/js/main.min.js"></script>
+  <script src="https://kit.fontawesome.com/569218584e.js" crossorigin="anonymous"></script>
+
+
+
+
+
+
+
+  <script>
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'G-4VL1KV3F9J']);
+  
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+</script>
+
+
+
+
+
+
+
+
+<script>
+  // Showcase cards are positioned by script, so jump to a linked project once the page has settled.
+  window.addEventListener("load", function () {
+    var target = location.hash.indexOf("#project-") === 0 && document.getElementById(location.hash.slice(1));
+    if (target) { setTimeout(function () { target.scrollIntoView(); }, 300); }
+  });
+</script>
+
+      <style>
+.videoWrapper {
+	position: relative;
+	padding-bottom: 56.333%;
+	height: 0;
+    background: black;
+}
+.videoWrapper iframe {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+    border: 0;
+}    
+</style>
+
+<script>
+function get_youtube_id(url) {
+    var p = /^(?:https?:\/\/)?(?:www\.)?(?:youtu\.be\/|youtube\.com\/(?:embed\/|v\/|watch\?v=|watch\?.+&v=))((\w|-){11})(?:\S+)?$/;
+    return (url.match(p)) ? RegExp.$1 : false;
+}
+function vimeo_embed(url,el) {
+    var id = false;
+    $.ajax({
+      url: 'https://vimeo.com/api/oembed.json?url='+url,
+      async: true,
+      success: function(response) {
+        if(response.video_id) {
+          id = response.video_id;
+          if(url.indexOf('autoplay=1') !== -1) var autoplay=1; else var autoplay=0;
+          if(url.indexOf('loop=1') !== -1) var loop=1; else var loop=0;
+          var theInnerHTML = '<div class="videoWrapper"><iframe src="https://player.vimeo.com/video/'+id+'/?byline=0&title=0&portrait=0';
+          if(autoplay==1) theInnerHTML += '&autoplay=1';
+          if(loop==1) theInnerHTML += '&loop=1';
+          theInnerHTML += '" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe></div>'; 
+          el.innerHTML = theInnerHTML;
+        }
+      }
+    });
+}
+function video_embed() {
+    var p = document.getElementsByTagName('p');
+    for(var i = 0; i < p.length; i++) {
+        //check if this is an external url (that starts with https:// or http://
+        if (p[i].innerHTML.indexOf("http://") == 0 ||
+            p[i].innerHTML.indexOf("https://") == 0) {
+            var youtube_id = get_youtube_id(p[i].innerHTML);
+            if(youtube_id) {
+                if(p[i].innerHTML.indexOf('autoplay=1') !== -1) var autoplay=1; else var autoplay=0;
+                if(p[i].innerHTML.indexOf('loop=1') !== -1) var loop=1; else var loop=0;
+                var theInnerHTML = '<div class="videoWrapper"><iframe width="720" height="420" src="https://www.youtube.com/embed/' + youtube_id + '?rel=0&showinfo=0';
+                if(autoplay==1) theInnerHTML += '&autoplay=1';
+                if(loop==1) theInnerHTML += '&loop=1&playlist='+youtube_id+'&version=3';
+                if(p[i].innerHTML.indexOf('start=') !== -1) theInnerHTML += '&start='+p[i].innerHTML.substring(p[i].innerHTML.indexOf('start=')+6);
+                theInnerHTML += '" frameborder="0" allowfullscreen></iframe></div>';
+                p[i].innerHTML = theInnerHTML;
+            }
+            if(p[i].innerHTML.indexOf('vimeo.com') !== -1) {
+                //ask vimeo for the id and place the embed
+                vimeo_embed(p[i].innerHTML,p[i]);
+            }
+        }
+    }
+}
+video_embed();
+
+function mp3_embed() {
+    var p = document.getElementsByTagName('p');
+    for(var i = 0; i < p.length; i++) {
+        if(p[i].innerHTML.indexOf('.mp3') !== -1) {
+            var str = p[i].innerHTML.split('?');
+            if(str.length == 1) str[1] = '';
+            var str1 = str[1];
+            str1 = str1.replace('&','').replace('&','');
+            str1 = str1.replace('autoplay=1','').replace('autoplay=0','');
+            str1 = str1.replace('loop=1','').replace('loop=0','');
+            str1 = str1.replace('controls=0','').replace('controls=1','');
+
+            if (str[0].lastIndexOf('.mp3', str[0].length - 4) === str[0].length - 4 && str1.length == 0) {
+                if(str[1].indexOf('autoplay=1') !== -1) var autoplay=1; else var autoplay=0;
+                if(str[1].indexOf('loop=1') !== -1) var loop=1; else var loop=0;
+                if(str[1].indexOf('controls=0') !== -1) var controls=0; else var controls=1;
+                var newInnerHTML = '<audio';
+                if(autoplay==1) newInnerHTML += ' autoplay';
+                if(loop==1) newInnerHTML += ' loop';
+                if(controls==1) newInnerHTML += ' controls';
+                newInnerHTML += '><source src="'+str[0]+'" type="audio/mpeg">Your browser does not support the audio element.</audio>';
+                p[i].innerHTML = newInnerHTML;
+            }
+        }
+    }
+}
+mp3_embed();
+</script>
+
+  </body>
+</html>
